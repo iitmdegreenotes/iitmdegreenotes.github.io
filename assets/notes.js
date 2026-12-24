@@ -139,6 +139,7 @@ if (nav) {
 
   // Highlight the topic being read and name it in the top bar.
   let current;
+  const reading = parseFloat(getComputedStyle(root).scrollPaddingTop) + 46;
   const nameTopic = () => {
     if (!current) { where.textContent = T(where.dataset.en, where.dataset.hinglish); return; }
     const title = current.group.querySelector('summary').textContent;
@@ -146,8 +147,11 @@ if (nav) {
     where.textContent = week && /^H/.test(current.el.tagName) ? week[0] + ': ' + current.a.textContent : title;
   };
   const spy = () => {
-    let best;
-    for (const t of topics) if (t.el.getBoundingClientRect().top < 110) best = t;
+    let best, nearest = -Infinity;
+    for (const t of topics) {
+      const { top, height } = t.el.getBoundingClientRect();
+      if (height && top < reading && top >= nearest) { best = t; nearest = top; }
+    }
     if (best === current) return;
     current?.a.classList.remove('on');
     current = best;

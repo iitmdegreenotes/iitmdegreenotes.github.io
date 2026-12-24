@@ -1,0 +1,50 @@
+/* Practice pages: exam filter, questions with tappable options */
+html{scroll-padding-top:128px}
+.pick{position:sticky;top:53px;z-index:2;background:var(--bg);padding:12px 0 10px;border-bottom:1px solid var(--line)}
+.pick .btns{margin:0}
+.pick .btns button small{font-weight:400;font-size:15px}
+.paper{margin:18px 0 0;display:grid;gap:8px}
+.paper label{font-weight:700}
+.paper select{font:16px Mukta,sans-serif;color:var(--ink);background:var(--bg);border:1.5px solid var(--line);border-radius:8px;padding:8px 10px;width:100%;min-width:0}
+.count{color:var(--mut);margin:14px 0 0}
+.none{background:var(--bx);border-radius:10px;padding:18px 22px;margin:28px 0}
+.off{display:none!important}
+.toweek{margin:-12px 0 0}
+.ask{padding:34px 0 26px;border-bottom:1px solid var(--line)}
+.ask h2{font-size:24px;margin:0 0 10px}
+.given{border-left:3px solid var(--ink);padding:2px 0 2px 16px;margin:16px 0}
+.given p{margin:0}
+.given .nth{font-weight:700}
+.opts{list-style:none;margin:0 0 14px;padding:0}
+.opts li{margin:0 0 8px}
+.opts button{display:grid;grid-template-columns:1.4em 1fr;gap:6px;width:100%;text-align:left;font-weight:400;font-size:17px;line-height:1.45;padding:9px 14px}
+.opts button b{font-weight:700}
+.opts button[aria-pressed=true]{border-color:var(--ink);background:var(--bx)}
+.opts button em{grid-column:2;font-style:normal;font-weight:700}
+.opts button.right{background:var(--g);border-color:var(--ink)}
+.opts button.wrong{background:var(--qb);border-color:var(--q)}
+.check{margin:0 0 14px}
+.ask details{margin:0 0 14px}
+.ask summary{font-weight:700;color:var(--link)}
+.ask details>div{padding-top:12px}
+.right-is{font:700 21px/1.3 "Baloo 2",Mukta,sans-serif}
+.model{border-left:3px solid var(--line);padding-left:16px}
+.why{list-style:none;padding:0}
+.why li{display:grid;grid-template-columns:1.6em 1fr;gap:6px;margin:0 0 8px}
+.why .ok{background:var(--gb);border-radius:6px;padding:6px 10px;margin-left:-10px}
+.tip{background:var(--ybox);border-radius:4px 20px 4px 4px;padding:12px 18px}
+.asked{color:var(--mut);font-size:16px;margin:0}
+@media(max-width:900px){.pick{top:51px}.ask{padding:26px 0 20px}.opts button{font-size:16px;padding:9px 11px}}
+@media(max-width:560px){.pick .btns{gap:6px}.pick .btns button{padding:6px 10px;font-size:15px}}
+@media print{.pick,.paper,.check{display:none}.ask{break-inside:avoid}}
+.gr{margin:16px 0;overflow-x:auto}
+.gr svg{max-width:100%;margin:0}
+.gr .nd{fill:var(--bx);stroke:var(--ink);stroke-width:1.5}
+.gr .st,.gr .lb{font:14px Consolas,Menlo,monospace}
+.gr .lbg{fill:var(--bg)}
+.tt{width:auto}
+.tt th,.tt td{text-align:center;padding:4px 12px}
+.mats{display:flex;flex-wrap:wrap;gap:14px 28px;margin:16px 0}
+.mat{display:inline-flex;align-items:center;gap:8px}
+.mat table{width:auto;margin:0;border-collapse:separate;border-spacing:0;border:solid var(--ink);border-width:0 1.5px;border-radius:7px}
+.mat td{border:0;padding:1px 9px;text-align:right;background:none}

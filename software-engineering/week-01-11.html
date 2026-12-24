@@ -1,0 +1,594 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title data-hi="Software Engineering Week 1-5 aur 7-11 | Degree Notes">Software Engineering Weeks 1-5 and 7-11 | Degree Notes</title>
+<meta name="description" content="Software Engineering exam notes in English and Hinglish: SDLC, requirements, COCOMO, design, Git, SOLID, testing, deployment, cross-questions and numericals." data-hi-content="Software Engineering Hinglish exam notes: SDLC, requirements, COCOMO, design, Git, SOLID, testing, deployment, cross-questions aur numericals.">
+<meta property="og:title" content="Software Engineering Weeks 1-5 and 7-11 | Degree Notes">
+<meta property="og:description" content="Software Engineering exam notes in English and Hinglish: SDLC, requirements, COCOMO, design, Git, SOLID, testing, deployment, cross-questions and numericals.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://iitmdegreenotes.github.io/software-engineering/week-01-11.html">
+<link rel="canonical" href="https://iitmdegreenotes.github.io/software-engineering/week-01-11.html">
+<link rel="icon" href="../assets/icon.svg" type="image/svg+xml">
+<script>document.documentElement.dataset.theme=(()=>{try{if(localStorage.notesTheme)return localStorage.notesTheme}catch(e){}return matchMedia('(prefers-color-scheme:dark)').matches?'dark':'light'})();try{if(localStorage.notesLang==='hi-Latn'){document.documentElement.lang='hi-Latn';document.documentElement.classList.add('wait')}}catch(e){}</script>
+<link rel="preload" href="../assets/fonts/mukta-400.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../assets/notes.css">
+</head>
+<body>
+<a class="skip" href="#main" data-hi="Seedha notes par jao">Skip to the notes</a>
+<div class="top"><button type="button" id="menu" aria-expanded="false" aria-controls="nav">Topics</button><a class="home" href="../index.html">Degree Notes</a><span id="where" data-en="Software Engineering, Weeks 1-5 and 7-11" data-hinglish="Software Engineering, Week 1-5 aur 7-11">Software Engineering, Weeks 1-5 and 7-11</span><button type="button" id="lang" aria-label="Hinglish mein padho">Hinglish</button><button type="button" id="theme" aria-label="Dark mode">Dark</button></div>
+<nav id="nav" aria-label="Topics">
+<input id="navq" type="search" placeholder="Search this page" data-hi-placeholder="Is page mein dhoondo" aria-label="Search this page" data-hi-aria-label="Is page mein dhoondo">
+<button type="button" id="allanswers">Open all answers</button>
+<p id="navnone" hidden data-hi="Kuch nahi mila. Chhota ya doosra word try karo.">Nothing found. Try a shorter or different word.</p>
+<details open><summary>Week 1: Software Development Process</summary><ol><li><a href="#w1" data-hi="Shuru se">Start</a></li><li><a href="#w1-5-phases">5 Phases</a></li><li><a href="#w1-sdlc-models-plan-and-document">SDLC Models — Plan and Document</a></li><li><a href="#w1-agile-perspective">Agile Perspective</a></li><li><a href="#w1-agile-ya-plan-and-document" data-hi="Agile ya Plan-and-Document?">Agile or Plan-and-Document?</a></li><li><a href="#w1-cross-questions">Cross questions</a></li></ol></details>
+<details><summary>Week 2: Software Requirements</summary><ol><li><a href="#w2" data-hi="Shuru se">Start</a></li><li><a href="#w2-users-ke-3-types-example-amazon-seller-portal" data-hi="Users ke 3 types (Example: Amazon Seller Portal)">3 types of users (Example: Amazon Seller Portal)</a></li><li><a href="#w2-gathering-techniques">Gathering Techniques</a></li><li><a href="#w2-functional-vs-non-functional">Functional vs Non-Functional</a></li><li><a href="#w2-srs-document-plan-document">SRS Document (Plan &amp; Document)</a></li><li><a href="#w2-bdd-aur-user-stories-agile" data-hi="BDD aur User Stories (Agile)">BDD and User Stories (Agile)</a></li><li><a href="#w2-cross-questions">Cross questions</a></li></ol></details>
+<details><summary>Week 3: User Interfaces (Interaction Design)</summary><ol><li><a href="#w3" data-hi="Shuru se">Start</a></li><li><a href="#w3-usability-goals">Usability Goals</a></li><li><a href="#w3-prototyping">Prototyping</a></li><li><a href="#w3-heuristic-evaluation-nielsen-se-adapted" data-hi="Heuristic Evaluation (Nielsen se adapted)">Heuristic Evaluation (adapted from Nielsen)</a></li><li><a href="#w3-cross-questions">Cross questions</a></li></ol></details>
+<details><summary>Week 4: Software Project Management</summary><ol><li><a href="#w4" data-hi="Shuru se">Start</a></li><li><a href="#w4-estimation">Estimation</a></li><li><a href="#w4-scheduling">Scheduling</a></li><li><a href="#w4-risk-management">Risk Management</a></li><li><a href="#w4-agile-project-management-scrum">Agile Project Management (Scrum)</a></li><li><a href="#w4-cross-questions">Cross questions</a></li></ol></details>
+<details><summary>Week 5: Software Design</summary><ol><li><a href="#w5" data-hi="Shuru se">Start</a></li><li><a href="#w5-coupling-aur-cohesion-sabse-important" data-hi="Coupling aur Cohesion (sabse important)">Coupling and Cohesion (most important)</a></li><li><a href="#w5-object-oriented-design">Object Oriented Design</a></li><li><a href="#w5-uml">UML</a></li><li><a href="#w5-cross-questions">Cross questions</a></li></ol></details>
+<details><summary>Version Control, Issue Tracking, Code Review</summary><ol><li><a href="#git" data-hi="Shuru se">Start</a></li><li><a href="#git-issue-tracking">Issue Tracking</a></li><li><a href="#git-code-review">Code Review</a></li><li><a href="#git-cross-questions">Cross questions</a></li></ol></details>
+<details><summary>Week 7: Software Development</summary><ol><li><a href="#w7" data-hi="Shuru se">Start</a></li><li><a href="#w7-debugging">Debugging</a></li><li><a href="#w7-metrics">Metrics</a></li><li><a href="#w7-clean-code">Clean Code</a></li><li><a href="#w7-cross-questions">Cross questions</a></li></ol></details>
+<details><summary>Week 8: Architecture, SOLID, Design Patterns</summary><ol><li><a href="#w8" data-hi="Shuru se">Start</a></li><li><a href="#w8-solid-important">SOLID (important)</a></li><li><a href="#w8-design-patterns">Design Patterns</a></li><li><a href="#w8-cross-questions">Cross questions</a></li></ol></details>
+<details><summary>Week 9: Software Testing (important)</summary><ol><li><a href="#w9" data-hi="Shuru se">Start</a></li><li><a href="#w9-levels">Levels</a></li><li><a href="#w9-unit-testing">Unit Testing</a></li><li><a href="#w9-blackbox-testing-code-dekhe-bina" data-hi="Blackbox Testing (code dekhe bina)">Blackbox Testing (without looking at the code)</a></li><li><a href="#w9-whitebox-testing-code-dekhkar" data-hi="Whitebox Testing (code dekhkar)">Whitebox Testing (looking at the code)</a></li><li><a href="#w9-integration-testing-module-interfaces-ke-errors" data-hi="Integration Testing — module &lt;i&gt;interfaces&lt;/i&gt; ke errors">Integration Testing: errors in module <i>interfaces</i></a></li><li><a href="#w9-other-system-tests">Other System Tests</a></li><li><a href="#w9-tdd-red-green-refactor">TDD — Red, Green, Refactor</a></li><li><a href="#w9-cross-questions">Cross questions</a></li></ol></details>
+<details><summary>Week 10: Deployment and Monitoring</summary><ol><li><a href="#w10" data-hi="Shuru se">Start</a></li><li><a href="#w10-hosting">Hosting</a></li><li><a href="#w10-continuous-integration">Continuous Integration</a></li><li><a href="#w10-performance">Performance</a></li><li><a href="#w10-monitoring">Monitoring</a></li><li><a href="#w10-cross-questions">Cross questions</a></li></ol></details>
+<details><summary>Week 11: Teams, Communication, Great Engineer</summary><ol><li><a href="#w11" data-hi="Shuru se">Start</a></li><li><a href="#w11-cross-questions">Cross questions</a></li></ol></details>
+<details><summary>Practice Numericals</summary><ol><li><a href="#num" data-hi="Shuru se">Start</a></li></ol></details>
+<details><summary>Last-minute Revision</summary><ol><li><a href="#rev" data-hi="Shuru se">Start</a></li></ol></details>
+</nav>
+<main id="main"><header class="hero"><h1 data-hi="Software Engineering, apni bhasha mein">Software Engineering, in plain English</h1><p data-hi="Week 1 se 5 aur 7 se 11 ke exam notes, IITM course slides par based. Analogies, cross-questions aur numericals ke saath.">Exam notes for weeks 1 to 5 and 7 to 11, based on the IITM course slides. With analogies, cross-questions and numericals.</p><p data-hi="Cross-question padho, pehle khud jawab socho, phir click karke check karo.">Read the cross-question, think of the answer yourself first, then click to check.</p></header>
+<article id="w1"><header class="week"><p>Week 1</p><h1>Software Development Process</h1></header>
+<p data-hi="Bada software chhote-chhote &lt;b&gt;modules (components)&lt;/b&gt; mein bata hota hai jo milkar requirements poori karte hain. Jaise Amazon mein Inventory Management, Payment Gateway, Recommendation.">Large software is divided into small <b>modules (components)</b> that work together to meet the requirements. In Amazon, for example: Inventory Management, Payment Gateway, Recommendation.</p>
+<div class="box ana"><h4>Analogy</h4><p data-hi="Ghar banana. Pehle family se poochhoge kya chahiye (Requirements), phir naksha (Design), phir construction (Development), phir check ki paani-bijli chal rahi hai (Testing), phir repair aur extra kamra (Maintenance).">Building a house. First you ask the family what they want (Requirements), then draw the blueprint (Design), then construct (Development), then check that water and electricity work (Testing), then do repairs and add a room (Maintenance).</p></div>
+<h2 id="w1-5-phases">5 Phases</h2>
+<div class="scroll"><table>
+<tr><th>Phase</th><th data-hi="Kya hota hai">What happens</th></tr>
+<tr><td><b>Requirements</b></td><td data-hi="System ke goals; client ko kya chahiye">Goals of the system; what the client needs</td></tr>
+<tr><td><b>Design</b></td><td data-hi="Big-picture view aur structure">Big-picture view and structure</td></tr>
+<tr><td><b>Development</b></td><td data-hi="Code likhna; kaam team mein bata hota hai, isliye clear interfaces aur documentation zaroori">Writing the code; work is divided across the team, so clear interfaces and documentation are essential</td></tr>
+<tr><td><b>Testing</b></td><td data-hi="Software requirements ke hisaab se behave karta hai ya nahi">Whether the software behaves according to its requirements</td></tr>
+<tr><td><b>Maintenance</b></td><td data-hi="Users ka usage monitor karna, updates, naye features">Monitoring how users use it, updates, new features</td></tr>
+</table></div>
+<p data-hi="&lt;b&gt;Client kaun ho sakta hai?&lt;/b&gt; (1) External user (bank customer), (2) Internal (company ka employee portal), (3) Doosra software (payment gateway jo e-commerce se judta hai)."><b>Who can the client be?</b> (1) An external user (bank customer), (2) internal (a company's employee portal), (3) another piece of software (a payment gateway that connects to an e-commerce site).</p>
+<p data-hi="&lt;b&gt;Seedha coding karne ke nuksaan:&lt;/b&gt; integration mein dikkat (har developer ki alag soch), aur naye feature jodna mushkil kyunki big picture hi nahi hai."><b>Problems with jumping straight to coding:</b> integration trouble (every developer thinks differently), and adding new features is hard because there is no big picture.</p>
+<p data-hi="&lt;b&gt;Testing levels:&lt;/b&gt; Unit → Integration → Acceptance. &lt;b&gt;Alpha&lt;/b&gt; = company ke andar ke log lab/staging mein. &lt;b&gt;Beta&lt;/b&gt; = real users, real environment mein."><b>Testing levels:</b> Unit → Integration → Acceptance. <b>Alpha</b> = people inside the company, in a lab or staging setup. <b>Beta</b> = real users in the real environment.</p>
+
+<h2 id="w1-sdlc-models-plan-and-document">SDLC Models — Plan and Document</h2>
+<p data-hi="&lt;b&gt;SDLC&lt;/b&gt; = woh stages jinse software customer ki pehli request se final product tak pahunchta hai. Pehle log &quot;Build and Fix&quot; karte the."><b>SDLC</b> = the stages that take software from the customer's first request to the final product. Earlier, people simply did "Build and Fix".</p>
+<h3>1. Waterfall</h3>
+<p data-hi="Ek phase khatam, tabhi agla. &lt;b&gt;Drawbacks:&lt;/b&gt; baad mein change mehenga; client ko khud nahi pata kya chahiye; designer ko nahi pata kaunsa design best; ek cycle 6–18 mahine.">The next phase starts only when the previous one is finished. <b>Drawbacks:</b> late changes are expensive; clients themselves do not know what they want; designers do not know which design is best; one cycle takes 6–18 months.</p>
+<div class="box ana"><h4>Analogy</h4><p data-hi="Shaadi ka card chhap jaane ke baad date badalna. Sab dobara karna padega.">Changing the date after the wedding cards are printed. Everything has to be redone.</p></div>
+<h3>2. Prototype Model</h3>
+<p data-hi="Asli software se pehle ek working namoona. Aksar baad mein phenk dete hain. &lt;b&gt;Fayda:&lt;/b&gt; jab solution/technical issues clear na ho, aur customer feedback mile. &lt;b&gt;Nuksaan:&lt;/b&gt; extra cost; kuch bugs phir bhi baad mein aate hain.">A working sample made before the real software. It is often thrown away afterwards. <b>Advantage:</b> useful when the solution or technical issues are not clear, and it brings customer feedback. <b>Disadvantage:</b> extra cost; some bugs still show up later.</p>
+<div class="box ana"><h4>Analogy</h4><p data-hi="Tailor pehle kachchi silai karke trial leta hai.">A tailor does a rough stitch and a trial fitting first.</p></div>
+<h3>3. Spiral Model</h3>
+<p data-hi="Thoda-thoda (incrementally) banao, feedback lo, sudharo, repeat.">Build a little at a time (incrementally), take feedback, improve, repeat.</p>
+
+<h2 id="w1-agile-perspective">Agile Perspective</h2>
+<p data-hi="&lt;b&gt;Agile Manifesto ke 4 values&lt;/b&gt; (left wali cheez zyada important):"><b>4 values of the Agile Manifesto</b> (the item on the left matters more):</p>
+<ol>
+<li><b>Individuals &amp; interactions</b> over processes &amp; tools</li>
+<li><b>Working software</b> over comprehensive documentation</li>
+<li><b>Customer collaboration</b> over contract negotiation</li>
+<li><b>Responding to change</b> over following a plan</li>
+</ol>
+<p><b>Approaches:</b> Extreme Programming (XP), Scrum, Kanban. <b>Practices:</b> User stories, Sprints, Stand-up meetings, TDD.</p>
+<div class="box ana"><h4>Analogy</h4><p data-hi="Waterfall = poori film shoot karke release. Agile = web series, har episode ke baad audience feedback se agla sudharo.">Waterfall = shoot the whole film, then release it. Agile = a web series, where audience feedback after each episode improves the next.</p></div>
+<h2 id="w1-agile-ya-plan-and-document" data-hi="Agile ya Plan-and-Document?">Agile or Plan-and-Document?</h2>
+<p data-hi="In sawaalon ka jawab &lt;b&gt;&quot;Haan&quot; ho to Plan &amp;amp; Document&lt;/b&gt;, &quot;Na&quot; ho to Agile: specification zaroori hai? customer available nahi? system bada/complex hai? long lifetime? software tools kharab? team alag-alag jagah? documentation culture? programming skill kamzor? regulation lagta hai?">If the answer to these questions is <b>"Yes", use Plan &amp; Document</b>; if "No", use Agile: Is a specification required? Is the customer unavailable? Is the system large or complex? Long lifetime? Poor software tools? Team in different places? Documentation culture? Weak programming skills? Subject to regulation?</p>
+<h2 id="w1-cross-questions">Cross questions</h2>
+<details class="q"><summary data-hi="Agile mein documentation hota hi nahi, sahi ya galat?">There is no documentation in Agile. True or false?</summary><span data-hi="Galat. Agile kehta hai working software ko documentation se &lt;i&gt;zyada&lt;/i&gt; value do, documentation zero karne ko nahi.">False. Agile says to value working software <i>more</i> than documentation, not to have zero documentation.</span></details>
+<details class="q"><summary data-hi="Prototype aur Spiral mein farak?">What is the difference between Prototype and Spiral?</summary><span data-hi="Prototype mein ek namoona banta hai jo aksar discard hota hai. Spiral mein asli software hi iterations mein badhta jaata hai.">In Prototype you build a sample that is often discarded. In Spiral the actual software itself grows over the iterations.</span></details>
+<details class="q"><summary data-hi="Aeroplane control software ke liye Agile ya Plan-and-Document?">Agile or Plan-and-Document for aeroplane control software?</summary><span data-hi="Plan-and-Document: safety-critical, real-time, regulated aur long-life system hai.">Plan-and-Document: it is a safety-critical, real-time, regulated system with a long life.</span></details>
+<details class="q"><summary data-hi="Alpha aur Beta testing mein main farak?">What is the main difference between Alpha and Beta testing?</summary><span data-hi="&lt;i&gt;Kaun aur kahan.&lt;/i&gt; Alpha: andar ke employees, lab/staging. Beta: actual users, live setting."><i>Who and where.</i> Alpha: internal employees, lab or staging. Beta: actual users, live setting.</span></details>
+</article>
+<article id="w2"><header class="week"><p>Week 2</p><h1>Software Requirements</h1></header>
+<p data-hi="&lt;b&gt;Requirement gathering kyun?&lt;/b&gt; Developer samjhe customer ko kya chahiye; customer bhi apni requirements par agree kare; warna baad mein cost aur iterations badhte hain. Analysis se &lt;b&gt;ambiguity, inconsistency, incompleteness&lt;/b&gt; pakadte hain."><b>Why gather requirements?</b> So that the developer understands what the customer needs and the customer also agrees on the requirements; otherwise cost and iterations grow later. Analysis catches <b>ambiguity, inconsistency and incompleteness</b>.</p>
+<h2 id="w2-users-ke-3-types-example-amazon-seller-portal" data-hi="Users ke 3 types (Example: Amazon Seller Portal)">3 types of users (Example: Amazon Seller Portal)</h2>
+<div class="scroll"><table>
+<tr><th>Type</th><th data-hi="Matlab">Meaning</th><th>School app example</th></tr>
+<tr><td><b>Primary</b></td><td data-hi="Khud baar-baar use karte hain (independent sellers, publishers)">Use it themselves again and again (independent sellers, publishers)</td><td data-hi="Teacher jo marks daalta hai">A teacher who enters marks</td></tr>
+<tr><td><b>Secondary</b></td><td data-hi="Kisi intermediary ke through use karte hain">Use it through an intermediary</td><td data-hi="Parent jo bachche se report poochta hai">A parent who asks the child for the report</td></tr>
+<tr><td><b>Tertiary</b></td><td data-hi="Use nahi karte, par affect hote hain ya purchase decision par asar daalte hain">Do not use it, but are affected by it or influence the purchase decision</td><td data-hi="School trustee jo app kharidta hai">A school trustee who buys the app</td></tr>
+</table></div>
+<h2 id="w2-gathering-techniques">Gathering Techniques</h2>
+<div class="scroll"><table>
+<tr><th>Technique</th><th data-hi="Kab best">Best when</th><th data-hi="Simple matlab">Simple meaning</th></tr>
+<tr><td>Questionnaire</td><td data-hi="Specific sawaal, bahut saare log">Specific questions, very many people</td><td>Google Form</td></tr>
+<tr><td>Interview (structured / semi / unstructured)</td><td data-hi="Issues explore karna">Exploring issues</td><td data-hi="One-to-one baat">One-to-one talk</td></tr>
+<tr><td>Focus group / workshop</td><td data-hi="Multiple viewpoints, consensus, conflicts dikhna">Multiple viewpoints, seeing consensus and conflicts</td><td>Group discussion</td></tr>
+<tr><td>Naturalistic observation</td><td data-hi="Context samajhna">Understanding the context</td><td data-hi="Shopkeeper ke saath din bitana (shadowing)">Spending a day with a shopkeeper (shadowing)</td></tr>
+<tr><td>Documentation study</td><td>Rules, procedures, regulations</td><td data-hi="Bank/RBI rules padhna">Reading bank or RBI rules</td></tr>
+</table></div>
+<div class="box trick"><h4 data-hi="Yaad rakhne ki trick">Memory trick</h4><p>"<b>Q I F N D</b>" — Questionnaire, Interview, Focus group, Naturalistic, Documentation.</p></div>
+<p data-hi="&lt;b&gt;Guidelines:&lt;/b&gt; stakeholders ki needs par focus, saare groups involve, techniques combine, pilot session chalao, aur pragmatic raho (data gathering mehenga hai)."><b>Guidelines:</b> focus on stakeholders' needs, involve all the groups, combine techniques, run a pilot session, and be pragmatic (data gathering is expensive).</p>
+
+<h2 id="w2-functional-vs-non-functional">Functional vs Non-Functional</h2>
+<div class="scroll"><table>
+<tr><th></th><th>Functional</th><th>Non-Functional</th></tr>
+<tr><td data-hi="Sawaal">Question</td><td data-hi="System &lt;b&gt;kya&lt;/b&gt; karega"><b>What</b> the system will do</td><td data-hi="System &lt;b&gt;kaise&lt;/b&gt; behave karega"><b>How</b> the system will behave</td></tr>
+<tr><td>Example</td><td data-hi="Seller catalogue add/edit/delete kare (input → output, f: I → O)">Seller can add/edit/delete the catalogue (input → output, f: I → O)</td><td data-hi="Naya product 5 sec mein dikhe">A new product shows up within 5 sec</td></tr>
+<tr><td>Types</td><td>Features</td><td>Reliability, Robustness, Performance, Portability, Security</td></tr>
+</table></div>
+<div class="box ana"><h4>Analogy</h4><p data-hi="Car: brake lagana = functional. 3 second mein rukna = non-functional.">Car: braking = functional. Stopping within 3 seconds = non-functional.</p></div>
+<p data-hi="&lt;b&gt;Reliability&lt;/b&gt; = same environment mein har baar same behaviour. &lt;b&gt;Robustness&lt;/b&gt; = galat/unexpected input ya error se sambhal jaana."><b>Reliability</b> = the same behaviour every time in the same environment. <b>Robustness</b> = coping with wrong or unexpected input and errors.</p>
+
+<h2 id="w2-srs-document-plan-document">SRS Document (Plan &amp; Document)</h2>
+<p data-hi="System analyst team ke saath banata hai. Isme: overall description, functional + non-functional requirements, &lt;b&gt;external interfaces&lt;/b&gt; (UI, hardware, software, communication), system features.">Prepared by the system analyst with the team. It contains: overall description, functional + non-functional requirements, <b>external interfaces</b> (UI, hardware, software, communication), system features.</p>
+<p data-hi="&lt;b&gt;Fayde:&lt;/b&gt; customer–developer agreement, rework kam, cost/schedule estimate ka base, future extension aasaan. &lt;b&gt;Drawback:&lt;/b&gt; bahut documentation; tabhi accha jab requirements fixed hon."><b>Advantages:</b> customer–developer agreement, less rework, a base for cost and schedule estimates, easier future extension. <b>Drawback:</b> a lot of documentation; good only when requirements are fixed.</p>
+
+<h2 id="w2-bdd-aur-user-stories-agile" data-hi="BDD aur User Stories (Agile)">BDD and User Stories (Agile)</h2>
+<p data-hi="&lt;b&gt;Behaviour Driven Design&lt;/b&gt; development se pehle aur dauraan app ke behaviour par sawaal poochta hai; requirements refine hoti rehti hain."><b>Behaviour Driven Design</b> asks questions about the app's behaviour before and during development, so requirements keep getting refined.</p>
+<pre>As a   [type of user]
+I want [action]
+So that [benefit]
+
+As an independent seller,
+I want to view my inventory
+So that I can see which products are low in stock.</pre>
+<h3>SMART User Stories</h3>
+<div class="scroll"><table>
+<tr><th>Letter</th><th data-hi="Matlab">Meaning</th><th>Example / Rule</th></tr>
+<tr><td><b>S</b>pecific</td><td data-hi="Exactly kya banana hai">Exactly what to build</td><td>"Search product" ❌ → "Search product by title" ✅</td></tr>
+<tr><td><b>M</b>easurable</td><td data-hi="Expected result pata ho">The expected result is known</td><td data-hi="&quot;Fast ho&quot; ❌ → &quot;3 sec mein dikhe&quot; ✅">"Should be fast" ❌ → "Shows within 3 sec" ✅</td></tr>
+<tr><td><b>A</b>chievable</td><td data-hi="Ek iteration (1–2 hafte) mein ho">Fits in one iteration (1–2 weeks)</td><td data-hi="Warna chhoti stories mein todo">Otherwise split it into smaller stories</td></tr>
+<tr><td><b>R</b>elevant</td><td data-hi="Business value ho">Has business value</td><td data-hi="&quot;Why?&quot; aur &quot;So what?&quot; poochho">Ask "Why?" and "So what?"</td></tr>
+<tr><td><b>T</b>imeboxed</td><td data-hi="Time budget khatam to ruko">Stop when the time budget is over</td><td data-hi="Chhodo, todo, ya reschedule">Drop, split or reschedule it</td></tr>
+</table></div>
+<p data-hi="&lt;b&gt;Fayde:&lt;/b&gt; lightweight, planning/priority mein madad, behaviour par focus, user se baatcheet. &lt;b&gt;Drawbacks:&lt;/b&gt; user se continuous contact possible nahi; bahut bade ya safety-critical projects par scale nahi hota."><b>Advantages:</b> lightweight, helps with planning and priorities, focuses on behaviour, keeps you talking to users. <b>Drawbacks:</b> continuous contact with users is not always possible; does not scale to very large or safety-critical projects.</p>
+<h2 id="w2-cross-questions">Cross questions</h2>
+<details class="q"><summary data-hi="&quot;System secure hona chahiye&quot; — kaunsi requirement, aur isme kya problem hai?">"The system should be secure": which kind of requirement is it, and what is wrong with it?</summary><span data-hi="Non-functional. Problem: measurable nahi hai. Better: &quot;5 galat password ke baad account 15 min lock ho.&quot;">Non-functional. The problem: it is not measurable. Better: "The account locks for 15 min after 5 wrong passwords."</span></details>
+<details class="q"><summary data-hi="Reliable software robust bhi hoga?">Is reliable software also robust?</summary><span data-hi="Zaroori nahi. Normal input par har baar sahi chal sakta hai (reliable) par galat input par crash ho sakta hai (robust nahi).">Not necessarily. It may work correctly every time on normal input (reliable) but crash on wrong input (not robust).</span></details>
+<details class="q"><summary data-hi="Interview ke hote focus group kyun?">Why use a focus group when you have interviews?</summary><span data-hi="Interview se ek hi nazariya milta hai. Focus group mein conflicts aur consensus saamne aate hain.">An interview gives you only one point of view. A focus group brings out conflicts and consensus.</span></details>
+<details class="q"><summary data-hi="Customer ko khud requirements clear nahi. SRS ya User Stories?">The customer is not clear about the requirements. SRS or User Stories?</summary><span data-hi="User Stories (BDD), kyunki wahan requirements continuously refine hoti hain.">User Stories (BDD), because there the requirements are refined continuously.</span></details>
+</article>
+<article id="w3"><header class="week"><p>Week 3</p><h1>User Interfaces (Interaction Design)</h1></header>
+<p data-hi="&lt;b&gt;Interaction Design activities:&lt;/b&gt; needs identify → alternative designs → interactive versions banao → evaluate."><b>Interaction Design activities:</b> identify needs → alternative designs → build interactive versions → evaluate.</p>
+<p data-hi="&lt;b&gt;Usability (ISO 9241-11):&lt;/b&gt; specified users, specified context mein, apne goals &lt;b&gt;effectiveness, efficiency aur satisfaction&lt;/b&gt; ke saath kitna achieve kar paate hain."><b>Usability (ISO 9241-11):</b> how well specified users, in a specified context, can achieve their goals with <b>effectiveness, efficiency and satisfaction</b>.</p>
+<h2 id="w3-usability-goals">Usability Goals</h2>
+<div class="scroll"><table>
+<tr><th>Goal</th><th data-hi="Matlab">Meaning</th><th>Example</th></tr>
+<tr><td>Effectiveness</td><td data-hi="Kaam ho paata hai ya nahi">Whether the task can be done at all</td><td data-hi="Saaman khareed paaye">Being able to buy the item</td></tr>
+<tr><td>Efficiency</td><td data-hi="Kam steps mein">In fewer steps</td><td>One-click buy</td></tr>
+<tr><td>Safety</td><td data-hi="Galti se bachao + recovery">Protection from mistakes + recovery</td><td data-hi="Undo, Recycle bin; Save aur Close button door. Therac-25 (radiation machine) safety failure ka famous case">Undo, Recycle bin; keeping Save and Close buttons apart. Therac-25 (a radiation machine) is a famous case of safety failure</td></tr>
+<tr><td>Learnability</td><td data-hi="Seekhna aasaan">Easy to learn</td><td data-hi="WhatsApp; complex kaam ke liye tutorials">WhatsApp; tutorials for complex tasks</td></tr>
+<tr><td>Memorability</td><td data-hi="Ek baar seekha to yaad rahe">Once learned, it stays with you</td><td data-hi="Cycle chalana">Riding a bicycle</td></tr>
+</table></div>
+<div class="box trick"><h4 data-hi="Yaad rakhne ki trick">Memory trick</h4><p data-hi="&quot;&lt;b&gt;E E S L M&lt;/b&gt;&quot;. Aur &lt;b&gt;User Experience goals&lt;/b&gt; alag hain: fun, enjoyable, satisfying, motivating. Yeh &lt;i&gt;subjective&lt;/i&gt; hote hain.">"<b>E E S L M</b>". And <b>User Experience goals</b> are different: fun, enjoyable, satisfying, motivating. These are <i>subjective</i>.</p></div>
+
+<h2 id="w3-prototyping">Prototyping</h2>
+<p data-hi="Seedha code kyun nahi? Pehla idea best nahi hota; interface banana mehenga hai; prototype se jaldi test, feedback, iterate.">Why not code straight away? The first idea is not the best; building an interface is expensive; a prototype lets you test, get feedback and iterate quickly.</p>
+<p data-hi="&lt;b&gt;Purpose:&lt;/b&gt; technical feasibility, vague requirements clear karna, user testing."><b>Purpose:</b> checking technical feasibility, clearing up vague requirements, user testing.</p>
+<ul>
+<li data-hi="&lt;b&gt;Storyboard:&lt;/b&gt; haath se bani comic. 3 cheezein — &lt;b&gt;Setting&lt;/b&gt; (kaun, kahan, kya kaam), &lt;b&gt;Sequence&lt;/b&gt; (steps), &lt;b&gt;Satisfaction&lt;/b&gt; (kyun use karega). Fayda: task par focus, kisi ek UI se commitment nahi, stakeholders ki shared understanding."><b>Storyboard:</b> a hand-drawn comic. 3 things: <b>Setting</b> (who, where, what task), <b>Sequence</b> (steps), <b>Satisfaction</b> (why they would use it). Advantage: focus on the task, no commitment to one UI, a shared understanding among stakeholders.</li>
+<li data-hi="&lt;b&gt;Paper prototype:&lt;/b&gt; kaagaz par screens. Code se aasaan, discussion shuru karta hai, turant badal sakte ho."><b>Paper prototype:</b> screens on paper. Easier than code, starts a discussion, can be changed instantly.</li>
+</ul>
+<div class="box ana"><h4>Analogy</h4><p data-hi="Film banne se pehle director storyboard banata hai.">A director makes a storyboard before shooting the film.</p></div>
+
+<h2 id="w3-heuristic-evaluation-nielsen-se-adapted" data-hi="Heuristic Evaluation (Nielsen se adapted)">Heuristic Evaluation (adapted from Nielsen)</h2>
+<p data-hi="&lt;b&gt;Heuristics&lt;/b&gt; = purane experience se bane rules of thumb. UI evaluate karne ke do tareeke: real users, ya expert designers guidelines se."><b>Heuristics</b> = rules of thumb built from past experience. Two ways to evaluate a UI: with real users, or by expert designers using guidelines.</p>
+<div class="scroll"><table>
+<tr><th>Group</th><th>Heuristic</th><th>Simple example</th></tr>
+<tr><td rowspan="3"><b>Understanding</b></td><td>Consistency</td><td data-hi="Har page par same layout, same naam">Same layout and same names on every page</td></tr>
+<tr><td>Familiar language &amp; metaphors</td><td>"Cart", "Wallet"</td></tr>
+<tr><td>Clean &amp; functional design</td><td data-hi="Faaltu cheez hatao">Remove what is not needed</td></tr>
+<tr><td rowspan="3"><b>Action</b></td><td>Freedom (undo + explore)</td><td data-hi="Ctrl+Z, trash se restore">Ctrl+Z, restoring from trash</td></tr>
+<tr><td>Flexibility</td><td data-hi="Naye aur expert dono ke liye. &lt;b&gt;Personalization&lt;/b&gt; = system tumhare liye badalta hai; &lt;b&gt;Customization&lt;/b&gt; = tum khud choose karte ho">For both new and expert users. <b>Personalization</b> = the system adapts to you; <b>Customization</b> = you choose for yourself</td></tr>
+<tr><td>Recognition over recall</td><td data-hi="Right-click menu vs {1} command yaad rakhna">Right-click menu vs remembering the <code>mv</code> command</td></tr>
+<tr><td rowspan="3"><b>Feedback</b></td><td>Show status (next steps, warnings)</td><td>Loading bar</td></tr>
+<tr><td>Prevent errors (constraints, suggestions)</td><td data-hi="Past date disable">Disable past dates</td></tr>
+<tr><td>Support error recovery</td><td data-hi="Problem saaf batao + solution do">State the problem clearly + give a solution</td></tr>
+</table></div>
+<div class="box ana"><h4>Analogy</h4><p data-hi="Recognition = MCQ exam. Recall = fill-in-the-blank. MCQ aasaan lagta hai na?">Recognition = an MCQ exam. Recall = fill in the blank. MCQs feel easier, don't they?</p></div>
+<h2 id="w3-cross-questions">Cross questions</h2>
+<details class="q"><summary data-hi="Netflix ke recommendations: personalization ya customization?">Netflix recommendations: personalization or customization?</summary><span data-hi="Personalization (system khud karta hai). Apni pasand ke topics select karna customization hai.">Personalization (the system does it by itself). Selecting the topics you like is customization.</span></details>
+<details class="q"><summary data-hi="&quot;Are you sure you want to delete?&quot; kaunsa heuristic?">"Are you sure you want to delete?" Which heuristic is this?</summary><span data-hi="Error prevention / advance warning. Delete ke baad &quot;Undo&quot; button = freedom aur error recovery.">Error prevention / advance warning. An "Undo" button after deleting = freedom and error recovery.</span></details>
+<details class="q"><summary data-hi="Effectiveness aur Efficiency mein farak?">What is the difference between effectiveness and efficiency?</summary><span data-hi="Effectiveness: kaam hua? Efficiency: kitni aasaani/kam steps mein hua?">Effectiveness: did the task get done? Efficiency: how easily, in how few steps?</span></details>
+<details class="q"><summary>Learnability vs Memorability?</summary><span data-hi="Learnability = pehli baar seekhna. Memorability = gap ke baad dobara yaad aana.">Learnability = learning it the first time. Memorability = remembering it again after a gap.</span></details>
+</article>
+<article id="w4"><header class="week"><p>Week 4</p><h1>Software Project Management</h1></header>
+<p data-hi="&lt;b&gt;Manager ke kaam:&lt;/b&gt; client–dev team ke beech contact, team banana/manage karna, scheduling, estimation, risk management, configuration management."><b>What a manager does:</b> contact between client and dev team, building and managing the team, scheduling, estimation, risk management, configuration management.</p>
+<h2 id="w4-estimation">Estimation</h2>
+<p data-hi="Kyun? Cost, schedule, aur bidding ke liye. Kya estimate? &lt;b&gt;Size&lt;/b&gt; (LOC / KLOC) aur &lt;b&gt;Effort&lt;/b&gt; (Person-Month = ek bande ka ek mahine ka kaam).">Why? For cost, schedule and bidding. What do you estimate? <b>Size</b> (LOC / KLOC) and <b>Effort</b> (Person-Month = one person's work for one month).</p>
+<p data-hi="12 PM = 4 developers × 3 months = 2 × 6 months (slide ka simplification; real life mein log badhane se time hamesha proportionally kam nahi hota).">12 PM = 4 developers × 3 months = 2 × 6 months (a simplification from the slides; in real life, adding people does not always reduce the time proportionally).</p>
+<ul>
+<li data-hi="&lt;b&gt;Empirical:&lt;/b&gt; anubhav se. &lt;i&gt;Expert Judgement&lt;/i&gt; (components ka andaza jodo; drawbacks: bias, optimism, factors miss) aur &lt;i&gt;Delphi&lt;/i&gt;."><b>Empirical:</b> from experience. <i>Expert Judgement</i> (add up estimates for the components; drawbacks: bias, optimism, missed factors) and <i>Delphi</i>.</li>
+<li data-hi="&lt;b&gt;Heuristic:&lt;/b&gt; mathematical formula, jaise COCOMO."><b>Heuristic:</b> a mathematical formula, such as COCOMO.</li>
+</ul>
+<h3>Delphi Technique</h3>
+<p data-hi="Coordinator experts ko SRS + estimate form deta hai → har expert alag se estimate bhejta hai → coordinator summary banakar sabko bhejta hai → kai rounds → final estimate.">Coordinator gives experts the SRS + estimate form → each expert sends an estimate separately → coordinator summarises and sends it to everyone → several rounds → final estimate.</p>
+<div class="box ana"><h4>Analogy</h4><p data-hi="Secret ballot jisme har round ke baad sabko summary dikhti hai, par kisi bade aadmi ka dabaav nahi padta.">A secret ballot where everyone sees a summary after each round, but there is no pressure from anyone senior.</p></div>
+<h3>COCOMO (Boehm, 1981)</h3>
+<p><code>Effort = a × (KLOC)^b</code> Person-Months</p>
+<div class="scroll"><table>
+<tr><th>Type</th><th data-hi="Pehchaan">How to recognise it</th><th>a</th><th>b</th></tr>
+<tr><td>Organic</td><td data-hi="Well-understood app, chhoti experienced team">Well-understood app, small experienced team</td><td>2.4</td><td>1.05</td></tr>
+<tr><td>Semi-detached</td><td data-hi="Experienced + inexperienced mix">A mix of experienced and inexperienced people</td><td>3.0</td><td>1.12</td></tr>
+<tr><td>Embedded</td><td data-hi="Hardware se tightly juda">Tightly tied to hardware</td><td>3.6</td><td>1.20</td></tr>
+</table></div>
+<p data-hi="&lt;b&gt;Steps:&lt;/b&gt; type decide → LOC estimate → initial effort → &lt;b&gt;EAF&lt;/b&gt; (15 cost drivers ke multipliers ka product) → final = initial × EAF."><b>Steps:</b> decide the type → LOC estimate → initial effort → <b>EAF</b> (product of the multipliers of 15 cost drivers) → final = initial × EAF.</p>
+<div class="box warn"><h4 data-hi="Dhyan do">Watch out</h4><p data-hi="Slide ke example mein Semi-detached, 4 KLOC ka jawab &lt;b&gt;15.83 PM&lt;/b&gt; likha hai, par formula 3.0 × 4^1.12 se &lt;b&gt;≈ 14.17 PM&lt;/b&gt; aata hai. 15.83 tab aata hai jab exponent 1.20 lagao. Isliye slide ka final 25.65 PM bhi badalkar ≈ 23.0 PM hota hai (14.17 × 1.62). Exam mein formula sahi lagao; agar graded question slide wale numbers par ho to TA/forum se confirm kar lo.">In the slides' example, the answer for Semi-detached, 4 KLOC is given as <b>15.83 PM</b>, but the formula 3.0 × 4^1.12 gives <b>≈ 14.17 PM</b>. You get 15.83 only with exponent 1.20. So the final 25.65 PM in the slides also becomes ≈ 23.0 PM (14.17 × 1.62). Use the correct formula in the exam; if a graded question uses the slides' numbers, confirm with a TA or on the forum.</p></div>
+
+<h2 id="w4-scheduling">Scheduling</h2>
+<p data-hi="Activities identify → tasks mein todo (&lt;b&gt;WBS&lt;/b&gt;) → dependencies → duration → chart/network → start/end dates → &lt;b&gt;critical path&lt;/b&gt; → resources.">Identify activities → break into tasks (<b>WBS</b>) → dependencies → duration → chart/network → start/end dates → <b>critical path</b> → resources.</p>
+<ul>
+<li data-hi="&lt;b&gt;WBS:&lt;/b&gt; tree. Root = project; leaf = ek developer ko dene layak task (~2 hafte)."><b>WBS:</b> a tree. Root = the project; leaf = a task that can be given to one developer (~2 weeks).</li>
+<li data-hi="&lt;b&gt;Activity Network:&lt;/b&gt; WBS ke leaves = nodes; duration aur dependency dikhata hai."><b>Activity Network:</b> leaves of the WBS = nodes; shows duration and dependency.</li>
+<li data-hi="&lt;b&gt;Gantt Chart:&lt;/b&gt; time-line par bars."><b>Gantt Chart:</b> bars on a time-line.</li>
+<li data-hi="&lt;b&gt;Critical Path:&lt;/b&gt; tasks ki woh chain jo project ki total duration tay karti hai (sabse lambi). Isme delay = project delay."><b>Critical Path:</b> the chain of tasks that decides the total duration of the project (the longest one). A delay here = a project delay.</li>
+</ul>
+<div class="box ana"><h4>Analogy</h4><p data-hi="Biryani: chawal, masala, salad saath-saath ban sakte hain, par jo chain sabse zyada time leti hai (marinate → pakana → dum) wahi khaane ka time decide karti hai.">Biryani: rice, masala and salad can be prepared in parallel, but the chain that takes longest (marinate → cook → dum) decides when you eat.</p></div>
+
+<h2 id="w4-risk-management">Risk Management</h2>
+<p data-hi="&lt;b&gt;Risk&lt;/b&gt; = project ke dauraan hone wali anticipated buri ghatna."><b>Risk</b> = an anticipated bad event that may happen during the project.</p>
+<div class="scroll"><table>
+<tr><th>Type</th><th>Example</th><th>Mitigation</th></tr>
+<tr><td><b>Technical</b></td><td data-hi="Galat functions/UI bana diye">Building the wrong functions or UI</td><td data-hi="Client se baat, prototypes">Talk to the client, prototypes</td></tr>
+<tr><td>Technical</td><td data-hi="External component mein kami">A shortfall in an external component</td><td>Benchmarking, inspections</td></tr>
+<tr><td><b>Project</b></td><td>Schedule slippage</td><td>Milestones, iterations, frequent communication</td></tr>
+<tr><td>Project</td><td data-hi="Knowledge ki kami">Lack of knowledge</td><td data-hi="Experienced hire ya outsource">Hire experienced people or outsource</td></tr>
+<tr><td>Project</td><td data-hi="Log chhod gaye (personnel shortfall)">People leave (personnel shortfall)</td><td>Cross-training</td></tr>
+<tr><td><b>Business</b></td><td data-hi="Product competitive nahi">The product is not competitive</td><td>Market research</td></tr>
+<tr><td>Business</td><td data-hi="&lt;b&gt;Gold plating&lt;/b&gt; (faaltu features)"><b>Gold plating</b> (unnecessary features)</td><td data-hi="Client se baat, cost-benefit analysis">Talk to the client, cost-benefit analysis</td></tr>
+</table></div>
+<p data-hi="&lt;b&gt;Risk = Probability × Impact&lt;/b&gt;. Impact: negligible 1, marginal 2, critical 3, catastrophic 4. Table ko descending sort karo."><b>Risk = Probability × Impact</b>. Impact: negligible 1, marginal 2, critical 3, catastrophic 4. Sort the table in descending order.</p>
+
+<h2 id="w4-agile-project-management-scrum">Agile Project Management (Scrum)</h2>
+<p data-hi="1–2 hafte ki iterations, team 4–9 log. &lt;b&gt;Sprint&lt;/b&gt; = fixed-time period jisme set kaam poora karna hai.">Iterations of 1–2 weeks, a team of 4–9 people. <b>Sprint</b> = a fixed time period in which a set amount of work must be finished.</p>
+<ul>
+<li data-hi="&lt;b&gt;Product Owner:&lt;/b&gt; client aur dev team ke beech."><b>Product Owner:</b> sits between the client and the dev team.</li>
+<li data-hi="&lt;b&gt;Scrum Master:&lt;/b&gt; dekhta hai process theek chal raha hai."><b>Scrum Master:</b> makes sure the process is running well.</li>
+<li data-hi="&lt;b&gt;Development Team:&lt;/b&gt; sprint ka kaam karne wale."><b>Development Team:</b> the people who do the sprint's work.</li>
+<li data-hi="&lt;b&gt;Product Backlog:&lt;/b&gt; prioritized kaam ki list."><b>Product Backlog:</b> a prioritized list of work.</li>
+<li data-hi="&lt;b&gt;Sprint Planning:&lt;/b&gt; kya hoga + kaise hoga (2 ghante per week of sprint)."><b>Sprint Planning:</b> what will be done + how (2 hours per week of sprint).</li>
+<li data-hi="&lt;b&gt;Daily Stand-up:&lt;/b&gt; kal kya kiya? aaj kya karunga? kya atka hai?"><b>Daily Stand-up:</b> what did I do yesterday? what will I do today? what is blocking me?</li>
+<li data-hi="&lt;b&gt;Sprint Review:&lt;/b&gt; bana hua &lt;i&gt;product&lt;/i&gt; demo karo."><b>Sprint Review:</b> demo the <i>product</i> that was built.</li>
+<li data-hi="&lt;b&gt;Retrospective:&lt;/b&gt; &lt;i&gt;process&lt;/i&gt; aur team par baat — kya accha, kya sudharna."><b>Retrospective:</b> discuss the <i>process</i> and the team: what went well, what to improve.</li>
+</ul>
+<p><b>Story Points:</b> 1 (easy), 2 (medium), 3 (complex). <b>Velocity</b> = points per sprint.</p>
+<h2 id="w4-cross-questions">Cross questions</h2>
+<details class="q"><summary data-hi="Stories count karne ke bajay points kyun?">Why use points instead of counting stories?</summary><span data-hi="Har story ka effort alag hota hai. 5 easy stories aur 5 complex stories same nahi.">Each story takes a different effort. 5 easy stories and 5 complex stories are not the same.</span></details>
+<details class="q"><summary data-hi="Review aur Retrospective mein farak?">What is the difference between Review and Retrospective?</summary><span data-hi="Review = &lt;i&gt;kya banaya&lt;/i&gt;. Retrospective = &lt;i&gt;kaise banaya&lt;/i&gt;.">Review = <i>what was built</i>. Retrospective = <i>how it was built</i>.</span></details>
+<details class="q"><summary data-hi="Kya non-critical task ki delay kabhi project delay kar sakti hai?">Can a delay in a non-critical task ever delay the project?</summary><span data-hi="Haan, agar delay uske slack (spare time) se zyada ho; tab naya critical path ban jaata hai.">Yes, if the delay is more than its slack (spare time); a new critical path is then formed.</span></details>
+<details class="q"><summary data-hi="Delphi, normal group discussion se behtar kyun?">Why is Delphi better than a normal group discussion?</summary><span data-hi="Experts alag-alag estimate dete hain, isliye group pressure aur ek insaan ka bias kam hota hai.">Experts give their estimates separately, so there is less group pressure and less of one person's bias.</span></details>
+</article>
+<article id="w5"><header class="week"><p>Week 5</p><h1>Software Design</h1></header>
+<p data-hi="&lt;b&gt;Design ka output:&lt;/b&gt; (1) Components/modules, (2) Interfaces, (3) Data structures, (4) Algorithms. Components + interfaces = &lt;b&gt;Software Architecture&lt;/b&gt; (high-level design)."><b>Output of design:</b> (1) Components/modules, (2) Interfaces, (3) Data structures, (4) Algorithms. Components + interfaces = <b>Software Architecture</b> (high-level design).</p>
+<p><b>Good design:</b> Correctness, Efficiency, Maintainability, Understandability.</p>
+<h2 id="w5-coupling-aur-cohesion-sabse-important" data-hi="Coupling aur Cohesion (sabse important)">Coupling and Cohesion (most important)</h2>
+<p data-hi="&lt;b&gt;Coupling&lt;/b&gt; = do modules &lt;i&gt;ke beech&lt;/i&gt; kitna interaction. &lt;b&gt;Cohesion&lt;/b&gt; = ek module &lt;i&gt;ke andar&lt;/i&gt; ke functions ek hi goal ke liye kitna saath kaam karte hain."><b>Coupling</b> = how much interaction there is <i>between</i> two modules. <b>Cohesion</b> = how closely the functions <i>inside</i> one module work together towards a single goal.</p>
+<p style="text-align:center;font-size:1.15rem"><b>Good design = HIGH Cohesion + LOW Coupling</b></p>
+<div class="box ana"><h4>Analogy</h4><p data-hi="Cricket team: wicketkeeper ke saare skills keeping ke liye (high cohesion). Aur har player ko har ball par doosre se poochhna na pade (low coupling).">Cricket team: all of a wicketkeeper's skills serve keeping (high cohesion). And no player should need to ask another before every ball (low coupling).</p></div>
+<h3 data-hi="Coupling types (upar best → neeche worst)">Types of coupling (best at the top → worst at the bottom)</h3>
+<div class="scroll"><table>
+<tr><th>Type</th><th data-hi="Matlab">Meaning</th><th data-hi="Ghar wali analogy">Everyday analogy</th></tr>
+<tr><td><b>Data</b></td><td data-hi="Sirf simple value pass: {1}">Only a simple value is passed: <code>view_inventory(seller_id)</code></td><td data-hi="Sirf roll number batana">Telling someone only your roll number</td></tr>
+<tr><td><b>Control</b></td><td data-hi="Flag bheja jo doosre module ka logic decide kare: {1}">A flag is sent that decides the other module's logic: <code>perform_actions(OPERATION_FLAG)</code></td><td data-hi="Remote se button dabakar control">Controlling something with a remote button</td></tr>
+<tr><td><b>Common</b></td><td>Global data share</td><td data-hi="Hostel ka common fridge, koi bhi badal de">A shared hostel fridge that anyone can change</td></tr>
+<tr><td><b>Content</b></td><td data-hi="Doosre module ke internals ko seedha use/badalna">Directly using or changing the internals of another module</td><td data-hi="Kisi ki diary kholkar edit karna">Opening someone's diary and editing it</td></tr>
+</table></div>
+<div class="box trick"><h4 data-hi="Yaad rakhne ki trick">Memory trick</h4><p data-hi="&quot;&lt;b&gt;D-C-C-C&lt;/b&gt;&quot;: Data &amp;lt; Control &amp;lt; Common &amp;lt; Content (badtar hota jaata hai).">"<b>D-C-C-C</b>": Data &lt; Control &lt; Common &lt; Content (it gets worse as you go).</p></div>
+<h3 data-hi="Cohesion types (upar best → neeche worst)">Types of cohesion (best at the top → worst at the bottom)</h3>
+<div class="scroll"><table>
+<tr><th>Type</th><th data-hi="Matlab">Meaning</th><th>Example</th></tr>
+<tr><td><b>Functional</b></td><td data-hi="Sab ek hi task ke liye">Everything serves one task</td><td>view / add / delete inventory</td></tr>
+<tr><td><b>Sequential</b></td><td data-hi="Ek ka output agle ka input">One part's output is the next part's input</td><td>create_order → check_availability → place_order</td></tr>
+<tr><td><b>Communicational</b></td><td data-hi="Sab same data structure use/update karte hain">All use or update the same data structure</td><td data-hi="Product module jo catalogue aur inventory dono ka add/edit/delete kare">A product module that does add/edit/delete for both catalogue and inventory</td></tr>
+<tr><td><b>Procedural</b></td><td data-hi="Sirf order mein chalte hain, purpose alag-alag">They only run in order; their purposes differ</td><td>login → add product → place order → logout</td></tr>
+<tr><td><b>Coincidental</b></td><td data-hi="Koi meaningful relation nahi">No meaningful relation</td><td data-hi="&quot;utils&quot; jisme kuch bhi thoonsa ho">A "utils" module with anything stuffed into it</td></tr>
+</table></div>
+<p><small data-hi="Extra (slides mein nahi): kitaabon mein &lt;i&gt;Temporal&lt;/i&gt; aur &lt;i&gt;Logical&lt;/i&gt; cohesion bhi milte hain.">Extra (not in the slides): textbooks also list <i>Temporal</i> and <i>Logical</i> cohesion.</small></p>
+
+<h2 id="w5-object-oriented-design">Object Oriented Design</h2>
+<ul>
+<li data-hi="&lt;b&gt;Object:&lt;/b&gt; data + methods; aksar real-world cheez."><b>Object:</b> data + methods; often a real-world thing.</li>
+<li data-hi="&lt;b&gt;Class:&lt;/b&gt; object banane ka template."><b>Class:</b> a template for making objects.</li>
+<li data-hi="&lt;b&gt;Encapsulation:&lt;/b&gt; data + methods ek saath, jisse data hiding/abstraction milta hai aur low coupling, high cohesion."><b>Encapsulation:</b> data + methods together, which gives data hiding/abstraction, low coupling and high cohesion.</li>
+</ul>
+<div class="box ana"><h4>Analogy</h4><p data-hi="Class = cookie cutter, object = cookie. Encapsulation = ATM: button dabao, andar ka system chhupa hua.">Class = cookie cutter, object = cookie. Encapsulation = an ATM: you press a button, the system inside stays hidden.</p></div>
+<div class="scroll"><table>
+<tr><th>Relationship</th><th data-hi="Pehchaan">How to recognise it</th><th>Example</th></tr>
+<tr><td>Association</td><td data-hi="A ko B ki help chahiye / A delegates to B">A needs help from B / A delegates to B</td><td>Seller → Inventory</td></tr>
+<tr><td>Composition / Aggregation</td><td data-hi="B, A ka part hai; A contains B">B is a part of A; A contains B</td><td>Catalogue → Products</td></tr>
+<tr><td>Inheritance</td><td>A is a kind of B</td><td>Books is a Product</td></tr>
+<tr><td>Dependency</td><td data-hi="A badla to B bhi badalna padega">If A changes, B must change too</td><td>B implements interface A</td></tr>
+</table></div>
+<p><small data-hi="Extra: strict UML mein composition = part whole ke bina nahi jeeta (ghar–kamra); aggregation = jee sakta hai (team–player).">Extra: in strict UML, composition = the part cannot live without the whole (house–room); aggregation = it can (team–player).</small></p>
+
+<h2 id="w5-uml">UML</h2>
+<p data-hi="&lt;b&gt;Modelling&lt;/b&gt; = system ka external, explicit representation. &lt;b&gt;Structural view&lt;/b&gt; → Class diagram (classes, attributes, operations, relationships). &lt;b&gt;Dynamic/behavioural view&lt;/b&gt; → &lt;b&gt;State machine&lt;/b&gt; (ek object ke states), &lt;b&gt;Activity&lt;/b&gt; (flow of control), &lt;b&gt;Interaction/Sequence&lt;/b&gt; (messages ka order)."><b>Modelling</b> = an external, explicit representation of the system. <b>Structural view</b> → Class diagram (classes, attributes, operations, relationships). <b>Dynamic/behavioural view</b> → <b>State machine</b> (states of one object), <b>Activity</b> (flow of control), <b>Interaction/Sequence</b> (order of messages).</p>
+<div class="box ana"><h4>Analogy</h4><p data-hi="Class diagram = family tree (kaun kisse juda). Sequence diagram = WhatsApp chat (kisne kab kya bheja).">Class diagram = a family tree (who is related to whom). Sequence diagram = a WhatsApp chat (who sent what, and when).</p></div>
+<p data-hi="&lt;b&gt;UML ke purposes:&lt;/b&gt; communication aur ideas, development guide karna, models se code generate karna."><b>Purposes of UML:</b> communicating ideas, guiding development, generating code from models.</p>
+<p data-hi="&lt;b&gt;VeriSIM:&lt;/b&gt; learning environment jo scenario simulate/trace karke class aur sequence diagrams verify karna sikhata hai (example: automated door lock — register passcode, lock, unlock)."><b>VeriSIM:</b> a learning environment that teaches you to verify class and sequence diagrams by simulating and tracing scenarios (example: an automated door lock with register passcode, lock, unlock).</p>
+<h2 id="w5-cross-questions">Cross questions</h2>
+<details class="q"><summary data-hi="Kya zero coupling possible/accha hai?">Is zero coupling possible, or good?</summary><span data-hi="Nahi. Modules ko milkar kaam karna hai. Goal &lt;i&gt;low&lt;/i&gt; coupling hai.">No. Modules have to work together. The goal is <i>low</i> coupling.</span></details>
+<details class="q"><summary data-hi="Flag argument kaunsi coupling banata hai aur kyun bura?">Which coupling does a flag argument create, and why is it bad?</summary><span data-hi="Control coupling. Caller ko callee ka andar ka logic pata hona padta hai. (Week 7 mein yahi code smell bhi hai.)">Control coupling. The caller has to know the callee's internal logic. (In Week 7 this is also a code smell.)</span></details>
+<details class="q"><summary data-hi="Sequential aur Procedural dono mein order hai, farak?">Both Sequential and Procedural have an order. What is the difference?</summary><span data-hi="Sequential mein &lt;b&gt;data&lt;/b&gt; aage jaata hai (output → input). Procedural mein sirf chalne ka order hai.">In Sequential, <b>data</b> moves forward (output → input). In Procedural there is only an order of execution.</span></details>
+<details class="q"><summary data-hi="Door ka &quot;Locked/Unlocked&quot; behaviour kis diagram se dikhoge?">Which diagram would you use to show a door's "Locked/Unlocked" behaviour?</summary>State machine diagram.</details>
+</article>
+<article id="git"><header class="week"><h1>Version Control, Issue Tracking, Code Review</h1></header>
+<p data-hi="&lt;b&gt;VCS&lt;/b&gt; source code ke changes track karta hai: kisne, kab, kya badla; versions; rollback. Yeh software configuration management ka part hai.">A <b>VCS</b> tracks changes to source code: who changed what and when; versions; rollback. It is a part of software configuration management.</p>
+<div class="box ana"><h4>Analogy</h4><p data-hi="Video game ke save points. Galti hui to pichhle save par laut jao.">Save points in a video game. If you make a mistake, go back to the last save point.</p></div>
+<div class="scroll"><table>
+<tr><th></th><th>Centralised (SVN, Perforce)</th><th>Distributed (Git)</th></tr>
+<tr><td>Repo</td><td data-hi="Ek server par">On one server</td><td data-hi="Har developer ke paas poori history">Every developer has the full history</td></tr>
+<tr><td>Server down</td><td data-hi="Kaam ruk sakta hai">Work can stop</td><td data-hi="Local kaam chalta rehta hai">Local work can continue</td></tr>
+<tr><td>Analogy</td><td data-hi="Library ki ek hi kitaab">A library's single copy of a book</td><td data-hi="Sabke paas poori photocopy">Everyone has a full photocopy</td></tr>
+</table></div>
+<p><b>Git:</b> Linus Torvalds, 2005, free &amp; open source. <b>3 states:</b> Modified → Staged → Committed.</p>
+<div class="box ana"><h4>Analogy</h4><p data-hi="Online shopping: item dekha (modified) → cart mein daala (staged) → order place (committed).">Online shopping: looked at an item (modified) → put it in the cart (staged) → placed the order (committed).</p></div>
+<div class="scroll"><table>
+<tr><th>Command</th><th data-hi="Kaam">Task</th></tr>
+<tr><td><code>git init</code> / <code>git clone URL</code></td><td data-hi="Naya repo / copy">New repo / copy</td></tr>
+<tr><td><code>git add f</code> → <code>git commit -m "msg"</code></td><td>Stage → save</td></tr>
+<tr><td><code>git push</code> / <code>git pull</code></td><td data-hi="Remote par bhejo / lao">Send to / bring from the remote</td></tr>
+<tr><td><code>git status</code>, <code>git diff</code>, <code>git log</code></td><td data-hi="Haal, farak, history">Status, difference, history</td></tr>
+<tr><td><code>git reset HEAD f</code></td><td>Unstage</td></tr>
+<tr><td><code>git checkout f</code></td><td data-hi="File ke uncommitted changes hatao">Discard a file's uncommitted changes</td></tr>
+<tr><td><code>git branch b</code>, <code>git checkout b</code>, <code>git checkout -b b</code></td><td data-hi="Banao, switch, dono ek saath">Create, switch, both at once</td></tr>
+<tr><td><code>git merge b</code></td><td data-hi="b ko current branch mein jodo">Join b into the current branch</td></tr>
+<tr><td><code>git branch -d b</code></td><td>Branch delete</td></tr>
+<tr><td><code>git rebase master</code></td><td data-hi="Current branch ka base latest master par shift">Move the base of the current branch to the latest master</td></tr>
+</table></div>
+<div class="box warn"><h4 data-hi="Dhyan do">Watch out</h4><p data-hi="Slide mein likha hai ki {1} &quot;committed but not pushed&quot; changes undo karta hai. Actual Git mein yeh working directory ke &lt;b&gt;uncommitted (unstaged)&lt;/b&gt; changes discard karta hai.">The slides say that <code>git checkout &lt;file&gt;</code> undoes changes that are "committed but not pushed". In actual Git it discards <b>uncommitted (unstaged)</b> changes in the working directory.</p></div>
+<p data-hi="&lt;b&gt;Branch&lt;/b&gt; = commit ka pointer; alag line of work. &lt;b&gt;Merge&lt;/b&gt; history jaisi hui waisi rakhta hai (zaroorat par three-way merge commit). &lt;b&gt;Rebase&lt;/b&gt; history ko seedhi line banata hai. Dono mein conflicts aa sakte hain."><b>Branch</b> = a pointer to a commit; a separate line of work. <b>Merge</b> keeps the history as it happened (with a three-way merge commit when needed). <b>Rebase</b> turns the history into a straight line. Both can have conflicts.</p>
+<p data-hi="&lt;b&gt;GitHub&lt;/b&gt; = Git repositories ki hosting service (issues, PR, access control, CI, wiki). Git ≠ GitHub."><b>GitHub</b> = a hosting service for Git repositories (issues, PR, access control, CI, wiki). Git ≠ GitHub.</p>
+<h2 id="git-issue-tracking">Issue Tracking</h2>
+<p data-hi="Developer/tester/user ke report kiye issues ko fix hone tak track karna. Fayde: quality, priority se cost kam, history, customer satisfaction, communication. GitHub par: assign, labels, comments, branch/PR link, close.">Tracking issues reported by developers, testers or users until they are fixed. Advantages: quality, lower cost through priorities, history, customer satisfaction, communication. On GitHub: assign, labels, comments, branch/PR link, close.</p>
+<p data-hi="&lt;b&gt;Flow:&lt;/b&gt; Issue → Branch → Commit → Pull Request → Review → Approve → Merge → Issue close (linked ho to automatically)."><b>Flow:</b> Issue → Branch → Commit → Pull Request → Review → Approve → Merge → Issue close (automatic if linked).</p>
+<h2 id="git-code-review">Code Review</h2>
+<p data-hi="Author ke alawa koi aur code jaanche: logic, documentation, best practices, standards. Fayde: quality, technical debt kam, risk kam, knowledge sharing, QA aasaan.">Someone other than the author checks the code: logic, documentation, best practices, standards. Advantages: quality, less technical debt, less risk, knowledge sharing, easier QA.</p>
+<p data-hi="&lt;b&gt;Pair Programming:&lt;/b&gt; do programmer, ek computer. Ek likhta hai, doosra saath-saath review; roles badalte rehte hain."><b>Pair Programming:</b> two programmers, one computer. One writes while the other reviews; they keep swapping roles.</p>
+<div class="box ana"><h4>Analogy</h4><p data-hi="Car rally: ek driver, ek navigator.">A car rally: one driver, one navigator.</p></div>
+<h2 id="git-cross-questions">Cross questions</h2>
+<details class="q"><summary data-hi="{1} aur {2} mein farak? (extra)">What is the difference between <code>git pull</code> and <code>git fetch</code>? (extra)</summary><span data-hi="Fetch sirf remote changes laata hai; pull = fetch + merge (ya rebase).">Fetch only brings the remote changes; pull = fetch + merge (or rebase).</span></details>
+<details class="q"><summary data-hi="Shared/public branch par rebase kyun khatarnak? (extra)">Why is rebasing a shared/public branch dangerous? (extra)</summary><span data-hi="Rebase commits ko dobara likhta hai, to doosron ki history mismatch ho jaati hai.">Rebase rewrites the commits, so other people's history no longer matches.</span></details>
+<details class="q"><summary data-hi="Testing hai to code review kyun?">If there is testing, why do code review?</summary><span data-hi="Testing bug-free hone ki guarantee nahi deta; review design, readability, security bhi pakadta hai.">Testing does not guarantee bug-free code; review also catches design, readability and security problems.</span></details>
+</article>
+<article id="w7"><header class="week"><p>Week 7</p><h1>Software Development</h1></header>
+<ul>
+<li data-hi="&lt;b&gt;Development environment:&lt;/b&gt; code likhne (editor) + chalane (compiler/interpreter) ke tools."><b>Development environment:</b> tools for writing code (editor) + running it (compiler/interpreter).</li>
+<li><b>IDE:</b> extra features — syntax check, find usages, rename everywhere (VS Code, PyCharm, Thonny).</li>
+<li data-hi="&lt;b&gt;Framework:&lt;/b&gt; common features ka ready bundle. &lt;b&gt;Flask&lt;/b&gt; routing aur server details sambhalta hai; &lt;b&gt;Jinja2&lt;/b&gt; template + data se dynamic page banata hai."><b>Framework:</b> a ready bundle of common features. <b>Flask</b> handles routing and server details; <b>Jinja2</b> builds a dynamic page from a template + data.</li>
+</ul>
+<div class="box ana"><h4>Analogy</h4><p data-hi="Editor = sirf chaku. IDE = modular kitchen. Framework = ready-made gravy base.">Editor = just a knife. IDE = a modular kitchen. Framework = a ready-made gravy base.</p></div>
+<h2 id="w7-debugging">Debugging</h2>
+<div class="scroll"><table>
+<tr><th>Term (slides)</th><th data-hi="Matlab">Meaning</th></tr>
+<tr><td><b>Error</b></td><td data-hi="Actual aur intended behaviour ka farak">The gap between actual and intended behaviour</td></tr>
+<tr><td><b>Failure</b></td><td data-hi="Observable error (galat output, exception)">An observable error (wrong output, exception)</td></tr>
+<tr><td><b>Fault</b></td><td data-hi="Code mein woh jagah/line jahan gadbad hai">The place/line in the code where the problem is</td></tr>
+<tr><td><b>Debugging</b></td><td data-hi="Failure ki wajah dhoondhna">Finding the cause of a failure</td></tr>
+</table></div>
+<p data-hi="&lt;b&gt;Steps:&lt;/b&gt; Reproduce → Cause find → Fix investigate → Implement → Test."><b>Steps:</b> Reproduce → Find the cause → Investigate a fix → Implement → Test.</p>
+<p data-hi="&lt;b&gt;Techniques:&lt;/b&gt; logging/print, dump &amp;amp; diff, debugger stepping, profiling (kaunsa hissa kitni baar aur kitni der chala)."><b>Techniques:</b> logging/print, dump &amp; diff, debugger stepping, profiling (which part ran how many times and for how long).</p>
+<p data-hi="&lt;b&gt;Strategies:&lt;/b&gt; &lt;i&gt;Input manipulation&lt;/i&gt; (input badlo, output dekho), &lt;i&gt;Backwards&lt;/i&gt; (galat output se peeche), &lt;i&gt;Forwards&lt;/i&gt; (trigger event se aage), &lt;i&gt;Blackbox&lt;/i&gt; (API docs/examples padho)."><b>Strategies:</b> <i>Input manipulation</i> (change the input, watch the output), <i>Backwards</i> (back from the wrong output), <i>Forwards</i> (forward from the trigger event), <i>Blackbox</i> (read API docs/examples).</p>
+<div class="box ana"><h4>Analogy</h4><p data-hi="Doctor: symptom (failure) dekha → tests → bimari ki jagah (fault) mili → ilaaj → dobara check.">A doctor: sees the symptom (failure) → tests → finds where the illness is (fault) → treatment → checks again.</p></div>
+<p><b>pdb:</b> <code>import pdb; pdb.set_trace()</code> — <code>n</code> next, <code>s</code> step into, <code>p x</code> print, <code>b</code> breakpoint, <code>c</code> continue.</p>
+<h2 id="w7-metrics">Metrics</h2>
+<p data-hi="&lt;b&gt;Cyclomatic Complexity = decisions + 1.&lt;/b&gt; &lt;b&gt;Raw metrics:&lt;/b&gt; LOC (total lines), LLOC (logical lines, har ek mein ek statement), SLOC (source lines), comment lines. &lt;b&gt;Halstead:&lt;/b&gt; operators/operands par based. Tool: &lt;b&gt;Radon&lt;/b&gt;."><b>Cyclomatic Complexity = decisions + 1.</b> <b>Raw metrics:</b> LOC (total lines), LLOC (logical lines, one statement each), SLOC (source lines), comment lines. <b>Halstead:</b> based on operators/operands. Tool: <b>Radon</b>.</p>
+<p><small data-hi="Extra (Halstead basics): n1, n2 = unique operators, operands; N1, N2 = total. Volume = (N1+N2) × log₂(n1+n2); Difficulty = (n1/2) × (N2/n2); Effort = D × V.">Extra (Halstead basics): n1, n2 = unique operators, operands; N1, N2 = totals. Volume = (N1+N2) × log₂(n1+n2); Difficulty = (n1/2) × (N2/n2); Effort = D × V.</small></p>
+<h2 id="w7-clean-code">Clean Code</h2>
+<p data-hi="&lt;b&gt;Code smells&lt;/b&gt; = problem ki taraf ishaara karne wali cheezein (Robert Martin, &quot;Clean Code&quot;)."><b>Code smells</b> = things that hint at a problem (Robert Martin, "Clean Code").</p>
+<ul>
+<li><b>Comments:</b> redundant (<code>i++ // increment i</code>), commented-out code.</li>
+<li data-hi="&lt;b&gt;Functions:&lt;/b&gt; ek se zyada kaam, bahut lambe, bahut arguments, flag arguments, dead functions."><b>Functions:</b> do more than one thing, too long, too many arguments, flag arguments, dead functions.</li>
+<li data-hi="&lt;b&gt;General:&lt;/b&gt; DRY (Don't Repeat Yourself), boundary par galat behaviour, explanatory variables use karo ({1}, na ki {2})."><b>General:</b> DRY (Don't Repeat Yourself), wrong behaviour at boundaries, use explanatory variables (<code>thirty_day_months</code>, not <code>m</code>).</li>
+</ul>
+<p data-hi="&lt;b&gt;Refactoring&lt;/b&gt; = behaviour badle bina structure sudharna. Slide mein tools: Pylint, flake8, vulture (yeh mainly problems &lt;i&gt;detect&lt;/i&gt; karte hain)."><b>Refactoring</b> = improving the structure without changing the behaviour. Tools in the slides: Pylint, flake8, vulture (these mainly <i>detect</i> problems).</p>
+<div class="box ana"><h4>Analogy</h4><p data-hi="Almari saaf karna: kapde wahi, bas tareeke se.">Tidying a cupboard: same clothes, just better organised.</p></div>
+<h2 id="w7-cross-questions">Cross questions</h2>
+<details class="q"><summary data-hi="Bug fix karna refactoring hai?">Is fixing a bug refactoring?</summary><span data-hi="Nahi. Refactoring behaviour nahi badalta; bug fix badalta hai.">No. Refactoring does not change behaviour; a bug fix does.</span></details>
+<details class="q"><summary data-hi="Kya low cyclomatic complexity matlab code clean hai?">Does low cyclomatic complexity mean the code is clean?</summary><span data-hi="Zaroori nahi. Kharab naam, duplication jaisi cheezein metrics mein nahi aati.">Not necessarily. Things like bad names and duplication do not show up in the metric.</span></details>
+<details class="q"><summary data-hi="{1} aur {2} mein farak?">What is the difference between <code>n</code> and <code>s</code>?</summary><span data-hi="{1} function ke andar jaata hai; {2} use chalakar agli line par."><code>s</code> goes inside the function; <code>n</code> runs it and moves to the next line.</span></details>
+</article>
+<article id="w8"><header class="week"><p>Week 8</p><h1>Architecture, SOLID, Design Patterns</h1></header>
+<p data-hi="&lt;b&gt;Architecture&lt;/b&gt; = elements/modules, unke relations, aur dono ki properties. &lt;b&gt;Component&lt;/b&gt; = alag, well-defined functionality. &lt;b&gt;Connector&lt;/b&gt; = components ke beech info le jaane wala (function calls, REST API). &lt;b&gt;Protocol&lt;/b&gt; = baat karne ke rules."><b>Architecture</b> = elements/modules, their relations, and the properties of both. <b>Component</b> = a separate, well-defined functionality. <b>Connector</b> = carries information between components (function calls, REST API). <b>Protocol</b> = the rules for talking.</p>
+<div class="scroll"><table>
+<tr><th>Style</th><th data-hi="Matlab">Meaning</th><th>Analogy</th></tr>
+<tr><td>Client-Server</td><td data-hi="Request par data">Data on request</td><td>Restaurant: customer–kitchen</td></tr>
+<tr><td>Pipe and Filter</td><td data-hi="Data ek se doosre mein, transform hota hua (compiler)">Data moves from one to the next, being transformed (compiler)</td><td data-hi="Water purifier ke stages">Stages of a water purifier</td></tr>
+<tr><td>Peer-to-Peer</td><td data-hi="Koi central system nahi; nodes resources share karte hain">No central system; nodes share resources</td><td data-hi="Torrent / dost aapas mein notes share">Torrent / friends sharing notes with each other</td></tr>
+<tr><td>MVC</td><td data-hi="Data ko view se alag">Keeps data separate from the view</td><td data-hi="Model = kitchen ka saaman, View = plate, Controller = waiter">Model = kitchen supplies, View = plate, Controller = waiter</td></tr>
+</table></div>
+<p data-hi="&lt;b&gt;MVC:&lt;/b&gt; Model = data (DB tables ki classes), View = GUI/presentation, Controller = views coordinate karta hai aur user ko model badalne deta hai."><b>MVC:</b> Model = data (classes for DB tables), View = GUI/presentation, Controller = coordinates the views and lets the user change the model.</p>
+<p data-hi="&lt;b&gt;Design smell&lt;/b&gt; = warning ki design anti-pattern ki taraf ja raha hai. Bachne ke liye SOLID; theek karne ke liye refactoring."><b>Design smell</b> = a warning that the design is heading towards an anti-pattern. SOLID helps you avoid it; refactoring helps you fix it.</p>
+<h2 id="w8-solid-important">SOLID (important)</h2>
+<div class="scroll"><table>
+<tr><th></th><th>Principle</th><th data-hi="Simple matlab">Simple meaning</th><th>Course example</th><th>Analogy</th></tr>
+<tr><td><b>S</b></td><td>Single Responsibility</td><td data-hi="Ek class, ek kaam">One class, one job</td><td data-hi="Ek class mein sab kuch = violation">Everything in one class = violation</td><td data-hi="Chef khana banaye, billing na kare">A chef should cook, not do the billing</td></tr>
+<tr><td><b>O</b></td><td>Open-Closed</td><td data-hi="Extension ke liye open, modification ke liye closed">Open for extension, closed for modification</td><td data-hi="Naya product type (Clothing) subclass se">A new product type (Clothing) through a subclass</td><td data-hi="Extension board mein naya plug, wiring mat kholo">Put a new plug in the extension board, do not open the wiring</td></tr>
+<tr><td><b>L</b></td><td>Liskov Substitution</td><td data-hi="Child ko parent ki jagah rakho to program na toote">Putting a child in place of the parent should not break the program</td><td>Email / SMS notification</td><td data-hi="Koi bhi charger jo same port ka vaada kare, kaam kare">Any charger that promises the same port should work</td></tr>
+<tr><td><b>I</b></td><td>Interface Segregation</td><td data-hi="Faaltu methods implement karne par majboor mat karo">Do not force a class to implement methods it does not need</td><td data-hi="Online order ko packaging/delivery steps zabardasti na do">Do not force packaging/delivery steps on an online order</td><td data-hi="Veg customer ko full thali mat thopo">Do not force a full thali on a veg customer</td></tr>
+<tr><td><b>D</b></td><td>Dependency Inversion</td><td data-hi="Implementation nahi, abstraction/interface par depend">Depend on an abstraction/interface, not on the implementation</td><td>Payment interface → PayTM, GPay, UPI</td><td data-hi="Wall socket: koi bhi appliance">Wall socket: any appliance</td></tr>
+</table></div>
+<div class="box warn"><h4 data-hi="Dhyan do">Watch out</h4><p data-hi="Slide mein Liskov ki line &quot;Derived classes should be substitutable &lt;i&gt;by&lt;/i&gt; their base class&quot; likhi hai. Sahi statement: derived class base class &lt;b&gt;ki jagah&lt;/b&gt; (substitutable &lt;i&gt;for&lt;/i&gt;) use ho sake. Parent B ki jagah child D rakhna hai.">The slides state Liskov as "Derived classes should be substitutable <i>by</i> their base class". The correct statement: a derived class can be used <b>in place of</b> (substitutable <i>for</i>) its base class. You put child D where parent B is expected.</p></div>
+<h2 id="w8-design-patterns">Design Patterns</h2>
+<p data-hi="Ek common design problem ka customizable, tested solution. &lt;b&gt;Elements:&lt;/b&gt; Problem, Solution, Consequences (trade-offs).">A customizable, tested solution to a common design problem. <b>Elements:</b> Problem, Solution, Consequences (trade-offs).</p>
+<p data-hi="&lt;b&gt;Creational&lt;/b&gt; (object banana) • &lt;b&gt;Structural&lt;/b&gt; (classes/objects jodna) • &lt;b&gt;Behavioural&lt;/b&gt; (interaction aur responsibility)"><b>Creational</b> (creating objects) • <b>Structural</b> (connecting classes/objects) • <b>Behavioural</b> (interaction and responsibility)</p>
+<div class="scroll"><table>
+<tr><th>Pattern</th><th>Type</th><th>Problem → Solution</th><th>Analogy</th><th>Con</th></tr>
+<tr><td><b>Factory</b></td><td>Creational</td><td data-hi="Direct {1} ki jagah factory method (courier service)">A factory method instead of direct <code>new</code> (courier service)</td><td data-hi="Order do, kitchen decide kare kaise banega">You place the order, the kitchen decides how to make it</td><td data-hi="Bahut subclasses">Too many subclasses</td></tr>
+<tr><td><b>Builder</b></td><td>Creational</td><td data-hi="Telescoping constructors → step-by-step banao (Book)">Telescoping constructors → build step by step (Book)</td><td>Subway sandwich</td><td>Extra classes</td></tr>
+<tr><td><b>Facade</b></td><td>Structural</td><td data-hi="Complex subsystem ka simple interface (place order)">A simple interface to a complex subsystem (place order)</td><td data-hi="Car ka start button">A car's start button</td><td data-hi="Facade kai objects se tightly coupled">The facade is tightly coupled to many objects</td></tr>
+<tr><td><b>Adapter</b></td><td>Structural</td><td data-hi="Incompatible interfaces jodo (currency conversion)">Connect incompatible interfaces (currency conversion)</td><td>Travel plug adapter</td><td data-hi="Complexity badhti hai">Adds complexity</td></tr>
+<tr><td><b>Iterator</b></td><td>Behavioural</td><td data-hi="Collection ka structure jaane bina traverse ({1}, {2})">Traverse a collection without knowing its structure (<code>hasNext()</code>, <code>next()</code>)</td><td data-hi="TV remote ka &quot;next channel&quot;">"Next channel" on a TV remote</td><td data-hi="Simple list ke liye overkill">Overkill for a simple list</td></tr>
+<tr><td><b>Observer</b></td><td>Behavioural</td><td data-hi="Subject observers ki list rakhe, change par notify">The subject keeps a list of observers and notifies them on change</td><td>YouTube subscribe + bell</td><td data-hi="&lt;small 1&gt;(extra)&lt;/small&gt; notify chain samajhna mushkil"><small>(extra)</small> the notify chain is hard to follow</td></tr>
+<tr><td><b>Strategy</b></td><td>Behavioural</td><td data-hi="Algorithms alag classes; context delegate kare (FIFO vs priority)">Algorithms in separate classes; the context delegates (FIFO vs priority)</td><td data-hi="Office: bus, auto, ya cab chuno">Going to office: choose bus, auto or cab</td><td data-hi="Kam algorithms ho to zaroorat nahi">Not needed when there are few algorithms</td></tr>
+</table></div>
+<div class="box trick"><h4 data-hi="Yaad rakhne ki trick">Memory trick</h4><p>Creational "<b>FB</b>" (Factory, Builder) • Structural "<b>FA</b>" (Facade, Adapter) • Behavioural "<b>IOS</b>" (Iterator, Observer, Strategy).</p></div>
+<h2 id="w8-cross-questions">Cross questions</h2>
+<details class="q"><summary>Facade vs Adapter?</summary><span data-hi="Facade complex cheez ko &lt;i&gt;simple&lt;/i&gt; banata hai. Adapter incompatible cheez ko &lt;i&gt;compatible&lt;/i&gt; banata hai.">Facade makes something complex <i>simple</i>. Adapter makes something incompatible <i>compatible</i>.</span></details>
+<details class="q"><summary>Factory vs Builder?</summary><span data-hi="Factory: &lt;i&gt;kaunsa&lt;/i&gt; object banana hai. Builder: ek complex object &lt;i&gt;kaise&lt;/i&gt;, step by step.">Factory: <i>which</i> object to create. Builder: <i>how</i> to create one complex object, step by step.</span></details>
+<details class="q"><summary data-hi="Square ko Rectangle ki subclass banana kyun problem? (classic)">Why is it a problem to make Square a subclass of Rectangle? (classic)</summary><span data-hi="Rectangle mein width aur height alag badalti hain; Square mein nahi. Substitute karne par behaviour toot jaata hai → LSP violation.">In a Rectangle, width and height change independently; in a Square they do not. Substituting one breaks the behaviour → LSP violation.</span></details>
+<details class="q"><summary data-hi="Kaunse pattern/principle se if-else ki lambi chain hategi?">Which pattern/principle removes a long if-else chain?</summary><span data-hi="Strategy pattern, jo Open-Closed follow karta hai.">The Strategy pattern, which follows Open-Closed.</span></details>
+</article>
+<article id="w9"><header class="week"><p>Week 9</p><h1>Software Testing (important)</h1></header>
+<p data-hi="&lt;b&gt;Test case = [I, S, R]&lt;/b&gt;: Input, State, expected Result. &lt;b&gt;Test suite&lt;/b&gt; = saare test cases."><b>Test case = [I, S, R]</b>: Input, State, expected Result. <b>Test suite</b> = all the test cases.</p>
+<p data-hi="Random tests ki badi ginti errors pakadne ki guarantee nahi. Isliye &lt;b&gt;minimal suite design&lt;/b&gt; karo jahan har case alag type ka error pakde.">A large number of random tests does not guarantee catching errors. So do <b>minimal suite design</b>, where each case catches a different kind of error.</p>
+<pre data-hi="if (x &amp;lt; y) min = x
+else       min = x     # BUG: min = y hona chahiye">if (x &lt; y) min = x
+else       min = x     # BUG: should be min = y</pre>
+<p data-hi="Cases: x&amp;lt;y, x&amp;gt;y, x=y. Bug sirf &lt;b&gt;x&amp;gt;y&lt;/b&gt; wale case se pakda jaayega.">Cases: x&lt;y, x&gt;y, x=y. Only the <b>x&gt;y</b> case catches the bug.</p>
+<h2 id="w9-levels">Levels</h2>
+<p data-hi="&lt;b&gt;Unit → Integration → System (Alpha, Beta) → Acceptance&lt;/b&gt; (customer decide kare accept karna hai ya nahi)."><b>Unit → Integration → System (Alpha, Beta) → Acceptance</b> (the customer decides whether to accept it).</p>
+<div class="box ana"><h4>Analogy</h4><p data-hi="Car: pehle har part alag (unit), phir engine+gearbox jodkar (integration), phir poori car (system), phir customer ki test drive (acceptance).">Car: first each part separately (unit), then engine + gearbox joined (integration), then the whole car (system), then the customer's test drive (acceptance).</p></div>
+<h2 id="w9-unit-testing">Unit Testing</h2>
+<p data-hi="&lt;b&gt;Kab:&lt;/b&gt; coding ke dauraan. &lt;b&gt;Kaun:&lt;/b&gt; code likhne wala. &lt;b&gt;Kyun:&lt;/b&gt; baaki modules ready na bhi hon, aur error localize karna aasaan. Tools: unittest, pytest."><b>When:</b> during coding. <b>Who:</b> the person who wrote the code. <b>Why:</b> it works even if other modules are not ready, and errors are easy to localize. Tools: unittest, pytest.</p>
+<ul>
+<li data-hi="&lt;b&gt;Driver:&lt;/b&gt; test ke neeche wale module ko &lt;i&gt;call&lt;/i&gt; karta hai (aur non-local data deta hai)."><b>Driver:</b> <i>calls</i> the module under test (and supplies non-local data).</li>
+<li data-hi="&lt;b&gt;Stub:&lt;/b&gt; module jise call karta hai uska &lt;i&gt;dummy&lt;/i&gt;; same parameters, simple behaviour."><b>Stub:</b> a <i>dummy</i> of a module that the tested module calls; same parameters, simple behaviour.</li>
+</ul>
+<div class="box trick"><h4 data-hi="Yaad rakhne ki trick">Memory trick</h4><p><b data-hi="Driver = upar se chalane wala (boss). Stub = neeche ka dummy (body double).">Driver = runs things from above (the boss). Stub = a dummy below (a body double).</b></p></div>
+<h2 id="w9-blackbox-testing-code-dekhe-bina" data-hi="Blackbox Testing (code dekhe bina)">Blackbox Testing (without looking at the code)</h2>
+<ul>
+<li data-hi="&lt;b&gt;Equivalence classes:&lt;/b&gt; aise input groups jinpar program ek jaisa behave kare; har group se ek representative. isPrime → prime, non-prime."><b>Equivalence classes:</b> groups of inputs on which the program behaves the same way; pick one representative from each. isPrime → prime, non-prime.</li>
+<li data-hi="&lt;b&gt;Boundary Value Analysis:&lt;/b&gt; class ki seema par test (isPrime → 0, 1; loop mein {1} vs {2})."><b>Boundary Value Analysis:</b> test at the edges of a class (isPrime → 0, 1; <code>n</code> vs <code>n-1</code> in a loop).</li>
+</ul>
+<h2 id="w9-whitebox-testing-code-dekhkar" data-hi="Whitebox Testing (code dekhkar)">Whitebox Testing (looking at the code)</h2>
+<div class="scroll"><table>
+<tr><th>Coverage</th><th>Rule</th><th>Example</th></tr>
+<tr><td>Branch</td><td data-hi="Har branch kam se kam ek baar">Every branch at least once</td><td><code>num&lt;50 || num&gt;150</code>: {49, 100}</td></tr>
+<tr><td>Multiple condition</td><td data-hi="Composite condition ka har component true aur false ho">Every component of a composite condition is both true and false</td><td>{49, 100, 200}</td></tr>
+<tr><td>Path</td><td data-hi="Har linearly independent path (Control Flow Graph se)">Every linearly independent path (from the Control Flow Graph)</td><td data-hi="neeche dekho">see below</td></tr>
+</table></div>
+<pre data-hi="# Slide ka code image mein hai; yeh uske paths se match karta hua reconstruction
+def isPrime(num):
+    if num &amp;lt;= 1:            # decision 1
+        return False
+    i = 2
+    while i &amp;lt; num:          # decision 2
+        if num % i == 0:    # decision 3
+            return False
+        i += 1
+    return True"># In the slides the code is an image; this is a reconstruction that matches its paths
+def isPrime(num):
+    if num &lt;= 1:            # decision 1
+        return False
+    i = 2
+    while i &lt; num:          # decision 2
+        if num % i == 0:    # decision 3
+            return False
+        i += 1
+    return True</pre>
+<p data-hi="Cyclomatic complexity = 3 + 1 = &lt;b&gt;4&lt;/b&gt; independent paths. Inputs: &lt;b&gt;1&lt;/b&gt; (≤1), &lt;b&gt;2&lt;/b&gt; (loop chalta hi nahi), &lt;b&gt;4&lt;/b&gt; (divisible), &lt;b&gt;3&lt;/b&gt; (loop chalta hai, divide nahi hota).">Cyclomatic complexity = 3 + 1 = <b>4</b> independent paths. Inputs: <b>1</b> (≤1), <b>2</b> (the loop never runs), <b>4</b> (divisible), <b>3</b> (the loop runs, nothing divides).</p>
+<h2 id="w9-integration-testing-module-interfaces-ke-errors" data-hi="Integration Testing — module &lt;i&gt;interfaces&lt;/i&gt; ke errors">Integration Testing: errors in module <i>interfaces</i></h2>
+<div class="scroll"><table>
+<tr><th>Approach</th><th data-hi="Kaise">How</th><th>Stubs?</th><th>Drivers?</th></tr>
+<tr><td>Big Bang</td><td data-hi="Sab ek saath; error dhoondhna mushkil; sirf chhote system">Everything at once; errors are hard to find; only for small systems</td><td>—</td><td>—</td></tr>
+<tr><td>Bottom-up</td><td data-hi="Neeche ke modules/sub-systems pehle">Lower modules/sub-systems first</td><td>No</td><td>Yes</td></tr>
+<tr><td>Top-down</td><td data-hi="Root se shuru, neeche badho">Start at the root, move down</td><td>Yes</td><td>No</td></tr>
+<tr><td>Mixed (Sandwich)</td><td data-hi="Dono; jo module ready ho">Both; whichever module is ready</td><td data-hi="Ho sakte hain">May be needed</td><td data-hi="Ho sakte hain">May be needed</td></tr>
+</table></div>
+<h2 id="w9-other-system-tests">Other System Tests</h2>
+<p data-hi="&lt;b&gt;Smoke:&lt;/b&gt; bade testing se pehle basic features chal rahe hain? &lt;b&gt;Performance:&lt;/b&gt; non-functional requirements check; &lt;b&gt;Stress:&lt;/b&gt; capacity se zyada load."><b>Smoke:</b> do the basic features work before deeper testing? <b>Performance:</b> checks non-functional requirements; <b>Stress:</b> more load than the capacity.</p>
+<div class="box ana"><h4>Analogy</h4><p data-hi="Smoke = TV on karke dekhna dhuaan to nahi. Stress = lift mein limit se zyada log.">Smoke = switching on the TV to see that there is no smoke. Stress = more people in the lift than its limit.</p></div>
+<h2 id="w9-tdd-red-green-refactor">TDD — Red, Green, Refactor</h2>
+<p data-hi="&lt;b&gt;Red:&lt;/b&gt; pehle test likho, fail hota dekho → &lt;b&gt;Green:&lt;/b&gt; minimum code jisse pass ho → &lt;b&gt;Refactor:&lt;/b&gt; code sudharo. Agile mein common."><b>Red:</b> write the test first and watch it fail → <b>Green:</b> the minimum code that makes it pass → <b>Refactor:</b> improve the code. Common in Agile.</p>
+<h2 id="w9-cross-questions">Cross questions</h2>
+<details class="q"><summary>100% branch coverage = bug-free?</summary><span data-hi="Nahi. Missing feature ya galat logic/data combinations phir bhi reh sakte hain.">No. Missing features or wrong logic/data combinations can still remain.</span></details>
+<details class="q"><summary data-hi="TDD mein test pehle fail kyun hona chahiye?">Why should the test fail first in TDD?</summary><span data-hi="Taaki pata ho test sach mein kuch check kar raha hai aur feature abhi bana nahi.">So you know the test really checks something and the feature does not exist yet.</span></details>
+<details class="q"><summary data-hi="Alpha/Beta kis level ka part hai (slides ke hisaab se)?">Which level are Alpha/Beta part of (according to the slides)?</summary><span data-hi="System testing. Alpha: organisation ki test team; Beta: selected customers.">System testing. Alpha: the organisation's test team; Beta: selected customers.</span></details>
+<details class="q"><summary>Age 18–60 valid. Test values?</summary>Classes: &lt;18, 18–60, &gt;60. Boundaries: 17, 18, 60, 61.</details>
+</article>
+<article id="w10"><header class="week"><p>Week 10</p><h1>Deployment and Monitoring</h1></header>
+<p data-hi="&lt;b&gt;Deployment&lt;/b&gt; = software ko users ke liye rakhna. &lt;b&gt;Monitoring&lt;/b&gt; = chalte app ki jaankari capture aur analyse karna."><b>Deployment</b> = making software available to users. <b>Monitoring</b> = capturing and analysing information about a running app.</p>
+<p data-hi="&lt;b&gt;Environments:&lt;/b&gt; Development (local, IDE) → Testing → Staging (production jaisa hi, remote) → Production (live)."><b>Environments:</b> Development (local, IDE) → Testing → Staging (just like production, remote) → Production (live).</p>
+<div class="box ana"><h4>Analogy</h4><p data-hi="Natak: ghar par practice → group rehearsal → dress rehearsal (staging) → live show (production).">A play: practice at home → group rehearsal → dress rehearsal (staging) → live show (production).</p></div>
+<p data-hi="&lt;b&gt;Staging kyun?&lt;/b&gt; Configuration ki galti se live system crash na ho, naye features preview, performance test."><b>Why staging?</b> So a configuration mistake does not crash the live system, to preview new features, and to test performance.</p>
+<div class="scroll"><table>
+<tr><th>Strategy</th><th data-hi="Kaise">How</th><th data-hi="Fayda / Nuksaan">Advantage / Disadvantage</th></tr>
+<tr><td><b>Blue/Green</b></td><td data-hi="Naya alag production environment; router switch">A new, separate production environment; switch the router</td><td data-hi="Rollback aasaan / &lt;small 1&gt;(extra)&lt;/small&gt; do environments ka kharcha">Easy rollback / <small>(extra)</small> cost of two environments</td></tr>
+<tr><td><b>Canary</b></td><td data-hi="Pehle thode users (random ya region/profile se), phir badhao">A few users first (random, or by region/profile), then increase</td><td data-hi="Risk kam / multiple instances manage karo">Less risk / multiple instances to manage</td></tr>
+<tr><td><b>Versioned</b></td><td data-hi="Saare versions zinda; user choose kare">All versions stay alive; the user chooses</td><td data-hi="User control / maintenance bhaari">User control / heavy maintenance</td></tr>
+</table></div>
+<div class="box trick"><h4 data-hi="Yaad rakhne ki trick">Memory trick</h4><p data-hi="Canary naam koyla-khadaan ki chidiya se: khatra pehle usse pata chalta tha.">The name canary comes from the coal-mine bird that gave early warning of danger.</p></div>
+<h2 id="w10-hosting">Hosting</h2>
+<div class="scroll"><table>
+<tr><th>Option</th><th data-hi="Kya milta hai">What you get</th><th>Pro / Con</th><th>Analogy</th></tr>
+<tr><td>Bare Metal</td><td data-hi="Apna hardware">Your own hardware</td><td data-hi="Highest performance / mehenga, maintenance">Highest performance / expensive, maintenance</td><td data-hi="Apna ghar">Your own house</td></tr>
+<tr><td>IaaS (AWS, DigitalOcean, Linode)</td><td>Virtual machine</td><td data-hi="Sasta / config khud, shared resources">Cheaper / you do the config, shared resources</td><td data-hi="Khaali flat kiraye par">Renting an empty flat</td></tr>
+<tr><td data-hi="PaaS (Heroku, App Engine)">PaaS (Heroku, App Engine)</td><td>Ready platform</td><td data-hi="Deploy aasaan / control kam">Easy to deploy / less control</td><td>Furnished PG</td></tr>
+</table></div>
+<h2 id="w10-continuous-integration">Continuous Integration</h2>
+<p><b>Flow:</b> Commit → CI server pull → Build + Test → Ready → Deployment server pull, build, test, deploy.</p>
+<p data-hi="&lt;b&gt;Best practices:&lt;/b&gt; single repository; build automate; build self-testing; roz mainline par commit; har commit par integration server build; broken build turant fix; deployment automate. Tools: Jenkins, CruiseControl (CI); Ant, Gradle (build)."><b>Best practices:</b> single repository; automate the build; make the build self-testing; commit to mainline daily; build on an integration server at every commit; fix broken builds immediately; automate deployment. Tools: Jenkins, CruiseControl (CI); Ant, Gradle (build).</p>
+<p data-hi="&lt;b&gt;Fayde:&lt;/b&gt; deployment time kam, release par bhaag-daud nahi, demo/prototype ready, modular code. &lt;b&gt;Drawback:&lt;/b&gt; shuru ka setup effort."><b>Advantages:</b> less deployment time, no rush at release, demo/prototype always ready, modular code. <b>Drawback:</b> the initial setup effort.</p>
+<h2 id="w10-performance">Performance</h2>
+<ul>
+<li data-hi="&lt;b&gt;Caching&lt;/b&gt; (Redis, Memcached; browser, page, DB query level). &lt;i&gt;Fridge mein rakha khana: baar-baar market nahi.&lt;/i&gt;"><b>Caching</b> (Redis, Memcached; browser, page, DB query level). <i>Food kept in the fridge: no need to go to the market every time.</i></li>
+<li data-hi="&lt;b&gt;Task queues:&lt;/b&gt; heavy kaam (hazaaron emails) request-response ke bahar; queue + workers. &lt;i&gt;Restaurant ka token system.&lt;/i&gt;"><b>Task queues:</b> heavy work (thousands of emails) is moved out of the request-response cycle; queue + workers. <i>A restaurant's token system.</i></li>
+<li data-hi="&lt;b&gt;Fast loading:&lt;/b&gt; minify code, compress (Gzip, Brotli). Speed ka seedha asar sales par."><b>Fast loading:</b> minify code, compress (Gzip, Brotli). Speed directly affects sales.</li>
+</ul>
+<h2 id="w10-monitoring">Monitoring</h2>
+<p data-hi="CPU, memory, storage, network latency. &lt;b&gt;Lighthouse&lt;/b&gt; = performance, SEO, accessibility report. &lt;b&gt;Customer behaviour:&lt;/b&gt; clickstream (pages ka sequence), dwell time, abandonment (flow beech mein chhodna). Analytics = har page mein chhota JS snippet.">CPU, memory, storage, network latency. <b>Lighthouse</b> = performance, SEO, accessibility report. <b>Customer behaviour:</b> clickstream (sequence of pages), dwell time, abandonment (leaving a flow midway). Analytics = a small JS snippet in every page.</p>
+<p data-hi="&lt;b&gt;A/B Testing:&lt;/b&gt; kuch users ko version A, kuch ko B; dekho kaun behtar (sales, dwell time, abandonment)."><b>A/B Testing:</b> version A for some users, B for others; see which is better (sales, dwell time, abandonment).</p>
+<h2 id="w10-cross-questions">Cross questions</h2>
+<details class="q"><summary>Canary vs Blue/Green?</summary><span data-hi="Blue/Green: saara traffic ek baar mein switch. Canary: dheere-dheere thode users se.">Blue/Green: switch all the traffic at once. Canary: gradually, starting with a few users.</span></details>
+<details class="q"><summary data-hi="Canary aur A/B testing same hai?">Are Canary and A/B testing the same?</summary><span data-hi="Mechanism milta-julta, maqsad alag. Canary = naya release safe hai? A/B = kaunsa version behtar perform karta hai?">Similar mechanism, different purpose. Canary = is the new release safe? A/B = which version performs better?</span></details>
+<details class="q"><summary data-hi="CI aur Continuous Deployment? (extra)">CI and Continuous Deployment? (extra)</summary><span data-hi="CI: code baar-baar merge + auto build/test. Continuous Deployment: pass hone par automatically production mein.">CI: merge code frequently + auto build/test. Continuous Deployment: goes to production automatically when it passes.</span></details>
+</article>
+<article id="w11"><header class="week"><p>Week 11</p><h1>Teams, Communication, Great Engineer</h1></header>
+<p data-hi="Software company ka purpose: users ko &lt;b&gt;value&lt;/b&gt; dena.">The purpose of a software company: giving <b>value</b> to users.</p>
+<div class="scroll"><table>
+<tr><th>Role</th><th data-hi="Kaam">Task</th></tr>
+<tr><td>Marketing</td><td>Opportunity, market research, audience</td></tr>
+<tr><td>Product Manager</td><td data-hi="Business goals, ROI, user needs, effort aur tech samajhna">Understands business goals, ROI, user needs, effort and tech</td></tr>
+<tr><td>Designer (UX)</td><td>Requirements → solutions, prototypes</td></tr>
+<tr><td>Software Engineer</td><td data-hi="Implement karna (aksar &lt;i&gt;kya&lt;/i&gt; banega yeh decide nahi karta)">Implements (often does not decide <i>what</i> gets built)</td></tr>
+<tr><td>Engineering Manager</td><td data-hi="Prioritize, teams coordinate, conflicts">Prioritises, coordinates teams, handles conflicts</td></tr>
+<tr><td>Sales</td><td data-hi="Bechna + feedback">Selling + feedback</td></tr>
+<tr><td>Support</td><td data-hi="Client problems solve + defects ka feedback">Solves client problems + gives feedback on defects</td></tr>
+<tr><td>Data Scientist</td><td data-hi="Data se decisions">Decisions from data</td></tr>
+<tr><td>Ethics &amp; Policy</td><td>ToS, licenses, privacy policy</td></tr>
+</table></div>
+<p data-hi="&lt;b&gt;Conceptual Integrity:&lt;/b&gt; team mein sabki same samajh ki kya ban raha hai aur kyun. Effective communication se aati hai."><b>Conceptual Integrity:</b> everyone in the team shares the same understanding of what is being built and why. It comes from effective communication.</p>
+<div class="box ana"><h4>Analogy</h4><p data-hi="Orchestra: sab ek hi dhun bajayein.">An orchestra: everyone plays the same tune.</p></div>
+<p data-hi="&lt;b&gt;Knowledge sharing tools:&lt;/b&gt; Issue trackers (JIRA, Pivotal Tracker), GitHub Pages, Slack, Stack Overflow. Log chhodte hain to knowledge bhi jaata hai → &lt;b&gt;cross-training&lt;/b&gt; aur documentation."><b>Knowledge sharing tools:</b> Issue trackers (JIRA, Pivotal Tracker), GitHub Pages, Slack, Stack Overflow. When people leave, knowledge leaves too → <b>cross-training</b> and documentation.</p>
+<p data-hi="&lt;b&gt;Productivity:&lt;/b&gt; sirf lines of code nahi. Apna feature deliver karke team ko ignore karna team productivity girata hai."><b>Productivity:</b> not just lines of code. Delivering your own feature while ignoring the team lowers team productivity.</p>
+<p data-hi="&lt;b&gt;Decisions:&lt;/b&gt; &lt;i&gt;Macro&lt;/i&gt; (architecture, frameworks) vs &lt;i&gt;Micro&lt;/i&gt; (ek module ka algorithm/data structure). &lt;b&gt;Rational process:&lt;/b&gt; decision identify → alternatives → outcomes socho → best evaluate → decide."><b>Decisions:</b> <i>Macro</i> (architecture, frameworks) vs <i>Micro</i> (algorithm/data structure of one module). <b>Rational process:</b> identify the decision → alternatives → think through outcomes → evaluate the best → decide.</p>
+<h2 id="w11-cross-questions">Cross questions</h2>
+<details class="q"><summary data-hi="&quot;Sabse zyada LOC = sabse productive&quot; — sahi?">"Most LOC = most productive": is that right?</summary><span data-hi="Nahi. Kam, saaf code behtar ho sakta hai.">No. Less, cleaner code can be better.</span></details>
+<details class="q"><summary data-hi="Flask ya Django chunna: macro ya micro?">Choosing Flask or Django: macro or micro?</summary>Macro.</details>
+<details class="q"><summary>Product Manager vs Engineering Manager?</summary><span data-hi="PM: &lt;i&gt;kya&lt;/i&gt; aur &lt;i&gt;kyun&lt;/i&gt;. EM: team &lt;i&gt;kaise&lt;/i&gt; deliver karegi.">PM: <i>what</i> and <i>why</i>. EM: <i>how</i> the team will deliver.</span></details>
+</article>
+<article id="num"><header class="week"><h1>Practice Numericals</h1></header>
+<details class="q"><summary>1. Organic project, 10 KLOC. Effort?</summary>2.4 × 10^1.05 = 2.4 × 11.22 = <b>26.93 PM</b></details>
+<details class="q"><summary>2. Embedded, 4 KLOC, EAF = 1.2. Final effort?</summary>3.6 × 4^1.2 = 3.6 × 5.278 = 19.0 PM; × 1.2 = <b>22.8 PM</b></details>
+<details class="q"><summary>3. Risks: A (50%, impact 4), B (80%, impact 2), C (30%, impact 3). Priority?</summary>A = 2.0, B = 1.6, C = 0.9 → <b>A &gt; B &gt; C</b></details>
+<details class="q"><summary data-hi="4. Code mein 2 {1} aur 1 {2}. Cyclomatic complexity?">4. The code has 2 <code>if</code> and 1 <code>for</code>. Cyclomatic complexity?</summary>3 + 1 = <b>4</b></details>
+<details class="q"><summary data-hi="5. Sprint mein 4 easy (1), 3 medium (2), 2 complex (3) stories done. Velocity?">5. In a sprint, 4 easy (1), 3 medium (2) and 2 complex (3) stories are done. Velocity?</summary>4 + 6 + 6 = <b>16 points</b></details>
+<details class="q"><summary data-hi="6. Tasks: A(3), B(5, A ke baad), C(2, A ke baad), D(4, B aur C ke baad). Duration aur critical path?">6. Tasks: A(3), B(5, after A), C(2, after A), D(4, after B and C). Duration and critical path?</summary><span data-hi="A-B-D = 12, A-C-D = 9. Critical path &lt;b&gt;A → B → D, 12 units&lt;/b&gt;. C ka slack 3.">A-B-D = 12, A-C-D = 9. Critical path <b>A → B → D, 12 units</b>. Slack of C is 3.</span></details>
+<details class="q"><summary data-hi="7. 24 PM ka kaam, 6 developers. Ideal duration?">7. 24 PM of work, 6 developers. Ideal duration?</summary><b>4 months</b> (ideal assumption)</details>
+<details class="q"><summary>8. Extra practice: Semi-detached, 4 KLOC, EAF = 1.62. Final effort?</summary><p data-hi="3.0 × 4^1.12 = 14.17 PM; × 1.62 = &lt;b&gt;22.96 PM&lt;/b&gt;, yaani lagbhag 23 PM.">3.0 × 4^1.12 = 14.17 PM; × 1.62 = <b>22.96 PM</b>, that is about 23 PM.</p></details><details class="q"><summary>9. Extra practice: n1 = 4, n2 = 3, N1 = 7, N2 = 6. Halstead Volume, Difficulty, Effort?</summary><p data-hi="Volume = (7 + 6) × log₂(4 + 3) = 13 × 2.807 = &lt;b&gt;36.5&lt;/b&gt;. Difficulty = (4/2) × (6/3) = &lt;b&gt;4&lt;/b&gt;. Effort = 4 × 36.5 = &lt;b&gt;146&lt;/b&gt;.">Volume = (7 + 6) × log₂(4 + 3) = 13 × 2.807 = <b>36.5</b>. Difficulty = (4/2) × (6/3) = <b>4</b>. Effort = 4 × 36.5 = <b>146</b>.</p></details><details class="q"><summary data-hi="10. Extra practice: Upar wale project (sawaal 6) mein C, 2 ki jagah 6 units le to?">10. Extra practice: In the project above (question 6), what if C takes 6 units instead of 2?</summary><p data-hi="A-C-D = 3 + 6 + 4 = 13, jo A-B-D (12) se zyada hai. Naya critical path &lt;b&gt;A → C → D, 13 units&lt;/b&gt;. C ka slack 3 tha aur delay 4, isliye project 1 unit late.">A-C-D = 3 + 6 + 4 = 13, which is more than A-B-D (12). New critical path <b>A → C → D, 13 units</b>. C had a slack of 3 and the delay is 4, so the project is 1 unit late.</p></details>
+</article>
+<article id="rev"><header class="week"><h1>Last-minute Revision</h1></header>
+<div class="scroll"><table>
+<tr><th>Topic</th><th data-hi="Ek line">One line</th></tr>
+<tr><td>SDLC</td><td>Req → Design → Dev → Test → Maintain</td></tr>
+<tr><td>Agile values</td><td>People, Working software, Collaboration, Change</td></tr>
+<tr><td>Users</td><td>Primary, Secondary, Tertiary</td></tr>
+<tr><td>FR / NFR</td><td data-hi="Kya / Kaise">What / How</td></tr>
+<tr><td>Story</td><td>As a… I want… So that… (SMART)</td></tr>
+<tr><td>Usability</td><td>Effective, Efficient, Safe, Learnable, Memorable</td></tr>
+<tr><td>COCOMO</td><td>2.4/1.05, 3.0/1.12, 3.6/1.20</td></tr>
+<tr><td>Risk</td><td>P × I</td></tr>
+<tr><td>Design</td><td>High cohesion, Low coupling</td></tr>
+<tr><td>Coupling</td><td>Data &lt; Control &lt; Common &lt; Content</td></tr>
+<tr><td>Cohesion (best first)</td><td>Functional, Sequential, Communicational, Procedural, Coincidental</td></tr>
+<tr><td>Git</td><td>Modified → Staged → Committed</td></tr>
+<tr><td>SOLID</td><td>SRP, OCP, LSP, ISP, DIP</td></tr>
+<tr><td>Patterns</td><td>Factory, Builder | Facade, Adapter | Iterator, Observer, Strategy</td></tr>
+<tr><td>Cyclomatic</td><td>Decisions + 1</td></tr>
+<tr><td>Integration</td><td>Top-down → Stubs; Bottom-up → Drivers</td></tr>
+<tr><td>TDD</td><td>Red → Green → Refactor</td></tr>
+<tr><td>Deploy</td><td>Blue/Green, Canary, Versioned</td></tr>
+<tr><td>Hosting</td><td data-hi="Bare metal, IaaS, PaaS">Bare metal, IaaS, PaaS</td></tr>
+</table></div>
+<p>All the best! 🎯</p>
+</article>
+<div class="pager"><a class="next" href="../index.html" data-hi="&lt;span 1&gt;Ye course yahan khatam&lt;/span&gt;&lt;b&gt;Saare courses dekho&lt;/b&gt;"><span>This course ends here</span><b>See all courses</b></a></div>
+</main>
+<script src="../assets/notes.js"></script>
+</body>
+</html>

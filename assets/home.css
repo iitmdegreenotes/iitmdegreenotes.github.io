@@ -1,0 +1,35 @@
+/* Home page only. */
+.homepage main{margin:0;padding:0 24px 80px}
+.homepage main>*{max-width:1080px}
+.gapfill{flex:1}
+.homepage .hero{padding:64px 0 40px}
+.homepage .hero h1{font-size:clamp(42px,7.5vw,84px);line-height:1;max-width:11em}
+.find{max-width:640px;margin-top:28px}
+.find label{display:block;font-weight:700;margin-bottom:6px}
+.find input{width:100%;font:20px Mukta,sans-serif;color:var(--ink);background:var(--bg);border:2px solid var(--ink);border-radius:4px 22px 4px 4px;padding:12px 18px}
+#hits{list-style:none;margin:10px 0 0;padding:0}
+#hits a{display:block;padding:10px 4px;border-bottom:1px solid var(--line);color:var(--ink);text-decoration:none}
+#hits a:hover b,#hits a:focus b{text-decoration:underline}
+#hits b{display:block;line-height:1.35}
+#hits span,#hitnote{color:var(--mut);font-size:16px}
+#hitnote{margin:8px 0 0}
+.course{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:16px 48px;padding:36px 0;border-top:1px solid var(--line)}
+.course h2{margin:0 0 8px;font-size:30px}
+.course p{margin:0;color:var(--mut)}
+.weeks{list-style:none;margin:0 0 18px;padding:0;display:grid;grid-template-columns:repeat(12,minmax(0,1fr));gap:6px}
+.weeks li{margin:0}
+.weeks a,.weeks span{display:grid;place-items:center;height:48px;font:700 19px/1 "Baloo 2",Mukta,sans-serif;border-radius:2px 13px 2px 2px}
+.weeks a{background:var(--y);color:var(--ink);text-decoration:none}
+.weeks a:hover{background:var(--ink);color:var(--bg)}
+.weeks span{border:1.5px dashed var(--mut);color:var(--mut)}
+.parts{list-style:none;margin:0;padding:0}
+.parts li{margin:0}
+.parts a{display:block;padding:8px 0;color:var(--ink);text-decoration:none}
+.parts a:hover b{text-decoration:underline}
+.parts b{color:var(--link)}
+.course .gap{margin-top:8px;font-size:16px}
+.tips{border-top:1px solid var(--line);padding-top:36px}
+.tips h2{margin:0 0 14px}
+.tips ol{max-width:40em;padding-left:24px}
+@media(max-width:900px){.course{grid-template-columns:1fr;padding:28px 0}.homepage main{padding:0 18px 60px}.homepage .hero{padding:40px 0 28px}}
+@media(max-width:560px){.weeks{grid-template-columns:repeat(6,minmax(0,1fr))}}

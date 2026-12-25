@@ -173,3 +173,28 @@ main a{overflow-wrap:anywhere}
 .top button{flex:none}
 .wait main,.wait nav{visibility:hidden}
 @media(max-width:560px){.top{gap:7px}.top button{padding:6px 9px;font-size:15px}}
+
+/* Search: results in the menu and on the home page, the marks on the page, the bar with Previous and Next */
+#navstate{margin:8px 6px 0;color:var(--mut)}
+#navstate:empty{display:none}
+#navfound{padding:0;margin:4px 0}
+.searching>details,.searching>#allanswers{display:none}
+#navfound a{border-bottom:1px solid var(--line);border-radius:0;padding:9px 6px}
+#navfound a span,#results a span{display:block;color:var(--mut)}
+#navfound a .line,#results a .line{color:var(--ink);overflow-wrap:anywhere}
+#navfound a b{display:block}
+#navfound .everywhere{color:var(--link);font-weight:700;border:0}
+.line mark{padding:0 1px;border-radius:2px;font-weight:700}
+.line:empty{display:none!important}
+::highlight(found){background-color:var(--y);color:var(--ink)}
+::highlight(here){background-color:var(--hot);color:var(--bg)}
+.finder{position:fixed;z-index:3;bottom:14px;left:50%;transform:translateX(-50%);display:flex;align-items:center;gap:8px;max-width:calc(100vw - 20px);background:var(--bg);border:2px solid var(--ink);border-radius:12px;padding:8px 10px 8px 16px}
+.finder[hidden]{display:none}
+.finder span{font-weight:700;white-space:nowrap}
+.finder>span{display:flex;gap:8px;min-width:0}
+.finder .what{overflow:hidden;text-overflow:ellipsis;max-width:14em}
+.finder button{flex:none}
+.finder button:disabled{opacity:.45;cursor:default}
+@media(min-width:901px){body:not(.homepage) .finder{left:calc(50% + 145px)}}
+@media(max-width:560px){.finder .what{display:none}.finder{gap:6px;width:max-content;padding:7px 8px 7px 12px}.finder button{padding:6px 9px;font-size:15px}}
+@media print{.finder{display:none}}

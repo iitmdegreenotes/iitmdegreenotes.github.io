@@ -7,11 +7,12 @@
 .find{max-width:640px;margin-top:28px}
 .find label{display:block;font-weight:700;margin-bottom:6px}
 .find input{width:100%;font:20px Mukta,sans-serif;color:var(--ink);background:var(--bg);border:2px solid var(--ink);border-radius:4px 22px 4px 4px;padding:12px 18px}
-#hits{list-style:none;margin:10px 0 0;padding:0}
-#hits a{display:block;padding:10px 4px;border-bottom:1px solid var(--line);color:var(--ink);text-decoration:none}
-#hits a:hover b,#hits a:focus b{text-decoration:underline}
-#hits b{display:block;line-height:1.35}
-#hits span,#hitnote{color:var(--mut);font-size:16px}
+#results ul{list-style:none;margin:0 0 10px;padding:0}
+#results h2{font-size:22px;margin:22px 0 2px}
+#results a{display:block;padding:10px 4px;border-bottom:1px solid var(--line);color:var(--ink);text-decoration:none}
+#results a:hover b,#results a:focus b{text-decoration:underline}
+#results b{display:block;line-height:1.35}
+#results a span,#hitnote{color:var(--mut);font-size:16px}
 #hitnote{margin:8px 0 0}
 .course{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:16px 48px;padding:36px 0;border-top:1px solid var(--line)}
 .course h2{margin:0 0 8px;font-size:30px}

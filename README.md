@@ -15,11 +15,11 @@ The button at the top of every page switches between English and Hinglish withou
 
 Still missing: Software Engineering weeks 6 and 12, and Part 1 of week 7 in Strategies for Professional Growth.
 
-The practice questions are reworded from the papers of January 2025 onwards, arranged by week and from older to newer papers, with explained answers.
+The practice questions are reworded from the papers of January 2025 onwards, with explained answers. You can do them week by week, from older to newer papers, or as one full paper in its real order.
 
 ## Editing the notes
 
-The site is plain HTML with no build step. Edit a page, push to `main`, and GitHub Pages updates the site.
+The site is plain HTML. Edit a page, run `python tools/make_search.py` so that the search on the home page knows the new text, push to `main`, and GitHub Pages updates the site.
 
 - One folder per course, one HTML file per group of weeks.
 - `assets/notes.css` and `assets/notes.js` are shared by every page.
@@ -27,7 +27,8 @@ The site is plain HTML with no build step. Edit a page, push to `main`, and GitH
 - Inside `data-hi`, `{1}` stands for the first formula, code or input of the English text, and `<span 2>` for its second tag with attributes. Plain `<b>` and `<i>` are written as usual. Example: `<p data-hi="Agar {1} bada ho">If <code>x</code> is large</p>`.
 - An element without `data-hi` shows the same text in both languages.
 - `assets/practice.css` and `assets/practice.js` are only for the practice pages.
-- `assets/topics.js` lists the topics for the home page search. When you add or rename a heading, update its line there and its link in the page's `<nav>`.
+- `assets/search.js` is the search of every page. `assets/search-en.js` and `assets/search-hi.js` hold the text for the home page search; `tools/make_search.py` writes them.
+- `assets/topics.js` lists the topic names, for the moment before that text has loaded. When you add or rename a heading, update its line there and its link in the page's `<nav>`.
 - To preview, open `index.html` in a browser and try both languages.
 
 ## Sources

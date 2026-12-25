@@ -1,4 +1,4 @@
-// Shared by every page: language, theme, topic menu, topic search, answers, printing.
+// Shared by every page: language, theme, topic menu, answers, printing. The search is in search.js.
 const $ = s => document.querySelector(s), $$ = s => [...document.querySelectorAll(s)];
 const root = document.documentElement;
 
@@ -103,39 +103,16 @@ addEventListener('pageshow', e => {
 const nav = $('#nav');
 if (nav) {
   const menu = $('#menu'), where = $('#where'), groups = [...nav.querySelectorAll('details')];
-  const search = $('#navq'), none = $('#navnone');
 
   const showMenu = open => { nav.classList.toggle('show', open); menu.setAttribute('aria-expanded', open); };
   menu.onclick = () => showMenu(!nav.classList.contains('show'));
   addEventListener('keydown', e => { if (e.key === 'Escape' && nav.classList.contains('show')) { showMenu(false); menu.focus(); } });
   nav.addEventListener('click', e => { if (e.target.closest('a')) showMenu(false); });
 
-  // Each topic link, the heading it points to, and the text under that heading.
+  // Each topic link and the heading it points to.
   const topics = [...nav.querySelectorAll('li a')].map(a => ({
-    a, group: a.closest('details'), el: document.getElementById(decodeURIComponent(a.hash.slice(1)))
+    a, get group() { return a.closest('details'); }, el: document.getElementById(decodeURIComponent(a.hash.slice(1)))
   })).filter(t => t.el);
-  const textUnder = t => {
-    let s = t.a.textContent;
-    if (/^H[23]$/.test(t.el.tagName))
-      for (let n = t.el.nextElementSibling; n && !/^H[23]$/.test(n.tagName); n = n.nextElementSibling) s += ' ' + n.textContent;
-    return s.toLowerCase();
-  };
-  search.oninput = () => {
-    const q = search.value.trim().toLowerCase();
-    let hits = 0;
-    topics.forEach(t => {
-      t.text ??= textUnder(t);
-      const hit = !q || t.text.includes(q);
-      t.a.parentNode.hidden = !hit;
-      hits += hit;
-    });
-    groups.forEach(g => {
-      const any = [...g.querySelectorAll('li')].some(li => !li.hidden);
-      g.hidden = !any;
-      g.open = q ? any : g === current?.group;
-    });
-    none.hidden = hits > 0;
-  };
 
   // Highlight the topic being read and name it in the top bar.
   let current;
@@ -158,8 +135,8 @@ if (nav) {
     nameTopic();
     if (!best) return;
     best.a.classList.add('on');
-    if (!search.value) groups.forEach(g => { g.open = g === best.group; });
-    if (innerWidth > 900) {
+    groups.forEach(g => { g.open = g === best.group; });
+    if (innerWidth > 900 && !nav.classList.contains('searching')) {
       const r = best.a.getBoundingClientRect();
       if (r.bottom > innerHeight || r.top < 60) nav.scrollTop += r.top - innerHeight / 2;
     }
@@ -186,8 +163,6 @@ if (nav) {
   });
 
   document.addEventListener('langchange', () => {
-    topics.forEach(t => { t.text = undefined; });
-    if (search.value) search.oninput();
     nameTopic();
     answerButtons.forEach(labelAnswers);
   });
